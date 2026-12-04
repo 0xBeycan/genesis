@@ -20,7 +20,7 @@
 
 ## Market
 
-<!-- Living form — starts empty at bootstrap. Competitor research happens
+<!-- Living form — starts empty. Competitor research happens
 during development (spec lane) to diversify and decide features; give each
 row a source + date. -->
 

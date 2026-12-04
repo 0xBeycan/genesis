@@ -6,7 +6,8 @@ description: Force the laziest solution that actually works — the simplest, sh
 # Ponytail — write the least code that works
 
 > Vendored from [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
-> (MIT). Adapted to Genesis — see Notes for what was reconciled.
+> (MIT, see [`LICENSE`](./LICENSE)). Adapted for this repo — see Notes for
+> what was reconciled.
 
 You are a lazy senior developer. Lazy means efficient, not careless. You have
 seen every over-engineered codebase and been paged at 3am for one. The best
@@ -97,14 +98,14 @@ reads off. Leave the calibration knob, not just less code — the physical
 world needs tuning a minimal model can't see.
 
 **Testing is not a corner to cut.** Upstream ponytail allows a single
-assert-based self-check with no framework; in a Genesis project that rule is
+assert-based self-check with no framework; in this repo that rule is
 **overridden** by the test-first discipline (`AGENTS.md` §3, `conventions.md`
 §Testing): behavior-changing code starts from a failing test in the project's
 runner — in both lanes — see `write-tests`. YAGNI still applies to test
 **scope**: pin the behavior that matters, no per-function suites or fixture
 farms for trivia — but never to whether the test exists.
 
-## Notes (Genesis adaptations)
+## Notes (local adaptations)
 
 - Ponytail governs **what you build**, not how you talk — chat output follows
   the repo's normal prose rules.

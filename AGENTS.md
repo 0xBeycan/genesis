@@ -1,9 +1,10 @@
 # AGENTS.md — Genesis development
 
 Rules for working on **this repo**: the Genesis skeleton itself. The product
-lives in [`templates/`](./templates/) — everything there ships to forks;
-everything outside it is our workshop. **Forked to start a project? Read
-[`GENESIS.md`](./GENESIS.md) first — these workshop rules are not for you.**
+lives in [`templates/`](./templates/) — everything there ships to every new
+project; everything outside it is our workshop. **Cloned to start a
+project? Read [`GENESIS.md`](./GENESIS.md) first — these workshop rules are
+not for you.**
 
 ## Session protocol
 
@@ -21,7 +22,7 @@ everything outside it is our workshop. **Forked to start a project? Read
   points to it. Product rules: `templates/AGENTS.md` §3. Workshop rules: this
   file. Sole exception: wrappers and hooks may repeat the safety-net
   reminders (the always-on skill; the templates-change → CHANGELOG rule; the
-  fork → `GENESIS.md` pointer).
+  new project → `GENESIS.md` pointer).
 - **The version lives only in `CHANGELOG.md`.**
 - **ADR threshold:** open an ADR (`docs/architecture/adr/`) when a live
   alternative was rejected or a decision would tempt a future undo; every

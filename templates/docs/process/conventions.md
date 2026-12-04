@@ -1,7 +1,7 @@
 # Conventions
 
 Keep only what applies to this project's stack; fill the stack-specific parts
-during/after the interview.
+as they are decided.
 
 ## Naming & structure
 
@@ -45,9 +45,8 @@ failed. The runner/library is stack-specific; the rules are not.
 Tests are mandatory, not optional. The runner is stack-specific; the discipline
 is not.
 
-- **The runner is configured at bootstrap** — `{{TEST_RUNNER}}`, chosen for
-  the stack, with one smoke test green before the first commit. Its command
-  lives in `AGENTS.md` §6 and `.github/workflows/ci.yml`.
+- **The runner** — `{{TEST_RUNNER}}`, chosen for the stack. Its command lives
+  in `AGENTS.md` §6 and `.github/workflows/ci.yml`.
 - **Test-first, both lanes.** Write a failing test (or executable acceptance
   check) before the code that satisfies it — in the vibe lane too. An agent has
   no gut feeling for regressions; the failing test is its feedback loop.

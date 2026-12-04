@@ -1,7 +1,7 @@
 # Security
 
-Baseline security expectations for every change. Stack-specific tooling is
-filled at bootstrap; the principles below hold from day one. The detailed companion to the
+Baseline security expectations for every change; the principles below hold
+from day one. The detailed companion to the
 **Security** line in `definition-of-done.md` and the **deny-by-default** rule in
 `conventions.md`.
 
@@ -29,14 +29,13 @@ filled at bootstrap; the principles below hold from day one. The detailed compan
 - **Pin / constrain versions;** review what a new dependency pulls in before
   adding it. Prefer fewer, well-maintained deps.
 - **Automated vulnerability + update checks** ({{scanner / audit command —
-  pick the ecosystem's current one at bootstrap}}) wired into CI from
-  bootstrap.
+  the ecosystem's current one}}) wired into CI from day one.
 - **License check** — confirm new deps' licenses are compatible with the project.
 
 ## Reporting a vulnerability
 
 - The reporting channel lives in the root `SECURITY.md` (the file GitHub's
-  Security tab surfaces) — that is the single fill-in; don't duplicate it here.
+  Security tab surfaces) — that is its single home; don't duplicate it here.
   Do **not** open a public issue for an unpatched vulnerability.
 
 ## Review

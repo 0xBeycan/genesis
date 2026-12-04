@@ -1,18 +1,17 @@
 # Automation — make the gate enforce itself
 
-The Definition of Done is only real if something checks it. Bootstrap wires
-the CI commands; add the rest as the project solidifies, so the gate doesn't
+The Definition of Done is only real if something checks it. CI runs the gate
+from day one; add the rest as the project solidifies, so the gate doesn't
 depend on anyone remembering.
 
 ## CI
 
 `.github/workflows/ci.yml` defines the quality gate (install · lint · typecheck ·
-test · build) and runs on `push` / `pull_request` from day one. The command
-steps ship as echo-TODOs; bootstrap (MATERIALIZE) replaces them with the
-real stack commands. The **"No placeholders left"** step is live from the start: it fails
-while any interview placeholder or unresolved fill-marker survives, so a
-half-filled bootstrap can't pass silently. Replace with your platform's CI if
-not GitHub.
+test · build) and runs on `push` / `pull_request`; its commands mirror
+`AGENTS.md` §6. The **"No placeholders left"** step fails while a double-brace
+placeholder survives in a doc or config file — e.g. a spec or ADR copied from
+its `_template` and left unfinished. Replace with your platform's CI if not
+GitHub.
 
 ## Local / pre-commit (optional)
 

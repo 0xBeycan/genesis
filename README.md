@@ -10,7 +10,7 @@ Genesis is two things:
    bank, portable skills, and a templated quality-gate CI. Everything a
    project starts with, shipped as templates.
 2. **A protocol** — [`GENESIS.md`](./GENESIS.md): point a coding agent at it
-   in your fork. It interviews you like a founding CTO — understands the idea,
+   in your clone. It interviews you like a founding CTO — understands the idea,
    challenges the scope, picks the stack (searching the web when freshness
    matters), covers the design process — then moves the skeleton to the repo
    root, scaffolds a running hello-world with a passing test and real CI, and
@@ -31,7 +31,7 @@ so no session ever re-explains the project:
 ## Layout
 
 ```
-templates/     ← THE PRODUCT: the complete skeleton a fork receives
+templates/     ← THE PRODUCT: the complete skeleton a new project receives
 GENESIS.md     ← the bootstrap protocol (interview → fill → move)
 CHANGELOG.md   ← the product's version history (single source of the version)
 AGENTS.md      ← rules for developing Genesis itself (this repo)
@@ -40,14 +40,22 @@ docs/          ← Genesis's own memory bank + ADRs
                  a templates/ change requires a CHANGELOG entry
 ```
 
-## How a fork starts
+## How a project starts
 
-1. Use this repository as a template (or fork it).
+1. Clone this repository into your new project's folder:
+   `git clone https://github.com/0xBeycan/genesis my-project` (or download
+   the ZIP).
 2. Tell your coding agent: **"Follow `GENESIS.md`."**
 3. It interviews you in plan/read-only mode, then — on your explicit yes —
-   sweeps the workshop files, moves `templates/` to the repo root, fills the
-   placeholders, and scaffolds a verified hello-world, leaving your project's
-   own foundation with the first commit prepared.
+   starts a fresh git history, sweeps the workshop files, moves `templates/`
+   to the repo root, fills the placeholders, and scaffolds a verified
+   hello-world, leaving your project's own foundation with the first commit
+   prepared.
+4. Create an empty repository on your host, add it as `origin`, and push.
+
+Nothing in the finished project points back to Genesis: no name, link,
+version, or shared history. Clone it — don't fork it or generate from it as a
+GitHub template; both keep a permanent link to this repo.
 
 From then on, every session just reads `AGENTS.md` + the memory bank and
 continues where the last one left off.
@@ -66,5 +74,5 @@ Gemini, …) on demand.
 
 ## License
 
-[MIT](./LICENSE) © Genesis — for this repo itself. Your fork's license is
-your own choice.
+[MIT](./LICENSE) © Genesis — for this repo itself. Your project's license
+is your own choice.

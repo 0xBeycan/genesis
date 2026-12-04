@@ -2,6 +2,23 @@
 
 > Newest entry on top. Each entry: what changed + the **Next step**.
 
+## 2026-12-04 — Zero-trace bootstrap (v0.10.0)
+
+- Audit of v0.9.0 against the owner's goal (no Genesis signature after
+  bootstrap): four template files still named Genesis after a guard-clean
+  fill, the version line was a deliberate trace, and about a dozen
+  process-doc lines narrated the bootstrap. All removed or rewritten as
+  present-state facts →
+  [ADR-0010](../architecture/adr/0010-zero-trace-bootstrap.md).
+- `GENESIS.md`: clone-only premise, step 1 always re-inits git, no version
+  note, a "bootstrap check" in Verify (fill markers, `TODO(ci)`,
+  self-exclusion), and a reviewed `genesis|skeleton` grep after
+  self-deletion. `ci.yml` (template) keeps only the double-brace guard.
+- Workshop: README documents the clone route; entry files and hook say
+  "Cloned"; `CHANGELOG.md` header serves the workshop only.
+- **Next step:** validate v0.10.0 with a real project started from a fresh
+  clone; check that the final grep comes back empty.
+
 ## 2026-07-17 — Dogfood run findings applied (v0.9.0)
 
 - The v0.8.0 protocol got its first end-to-end run (the founder's real

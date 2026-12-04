@@ -8,11 +8,11 @@
 > Whether it should be built is not your question — the founder answered that
 > by arriving. Understand it, then build it.
 >
-> This protocol assumes the Genesis skeleton: the repo contains `templates/`
-> (the complete project skeleton) plus Genesis's own workshop files. If
-> `templates/` is missing, stop and have the user copy the Genesis template
+> This protocol assumes a fresh clone of Genesis: the repo contains
+> `templates/` (the complete project skeleton) plus Genesis's own workshop
+> files. If `templates/` is missing, stop and have the user clone the Genesis
 > repo first — this file does not generate the skeleton, it only brings it to
-> life.
+> life. When it is done, nothing in the project points back to Genesis.
 
 ---
 
@@ -128,7 +128,7 @@ Write no files yet — keep notes.
     change later; quick-check availability where it matters: registry, domain,
     store — a registry's API often answers where the website blocks plain
     fetches; if the name itself is still open, `ideate` it),
-  - **license & copyright holder** (the fork's own choice, asked — never
+  - **license & copyright holder** (the project's own choice, asked — never
     inherited from the skeleton; MATERIALIZE writes the `LICENSE` file, and
     the placeholder guard cannot catch a wrong or missing one),
   - **where it runs and how it ships** (deploy target, distribution channel,
@@ -217,10 +217,9 @@ of Done's design box has a referent.
   differentiation. The Market table ships as an empty living form —
   competitor research happens during development (spec lane), to diversify
   and decide features, never at bootstrap.
-- **`context.md`** gets: stage, constraints, the assumption ledger, the
-  skeleton version (noted from the upstream `CHANGELOG.md` before the sweep —
-  **Genesis's single trace in the fork**; no other file references Genesis
-  after MATERIALIZE), a hint for the next agent.
+- **`context.md`** gets: stage, constraints, the assumption ledger, a hint
+  for the next agent. No Genesis version, name, or link — the project keeps
+  no trace of Genesis (MATERIALIZE step 7).
 - **Gotchas discovered along the way** (platform limits, API quirks, pricing
   cliffs found while searching) are seeds for `AGENTS.md` §11 — note them now,
   write them at MATERIALIZE.
@@ -254,16 +253,15 @@ Proceed only on an explicit yes; apply corrections first.
 
 In order — each step verifiable before the next:
 
-1. **Ensure a fresh history.** No `.git/`? `git init -b main`. The
-   skeleton's own history still present? `rm -rf .git && git init -b main` —
-   a fork's history opens with its own first commit; the upstream trail
-   lives in the skeleton's `CHANGELOG.md`. Every later step assumes a repo
-   exists.
-2. **Sweep the workshop.** First note the skeleton version from
-   `CHANGELOG.md` — `context.md` needs it after the sweep. Then delete
-   everything at the repo root **except** `.git/`, `templates/`, and
-   `GENESIS.md` (this file survives until the work is verified, so a broken
-   session can resume the protocol).
+1. **Start a fresh history.** `rm -rf .git && git init -b main` — any
+   `.git/` here is Genesis's own (its commits, its remote), never the
+   project's. The project's history opens with its own first commit; the
+   user adds their own remote after hand-over. (Resuming a broken run: this
+   step is met when `.git/` holds no commits and no remote.) Every later
+   step assumes a repo exists.
+2. **Sweep the workshop.** Delete everything at the repo root **except**
+   `.git/`, `templates/`, and `GENESIS.md` (this file survives until the
+   work is verified, so a broken session can resume the protocol).
 3. **Move the skeleton.** Move `templates/`'s contents — dotfiles included —
    to the root; remove the empty `templates/`.
 4. **Fill.** Resolve every `{{...}}` placeholder and every FILL-marked block
@@ -274,27 +272,35 @@ In order — each step verifiable before the next:
    section. **Prune what doesn't apply** — delete sections and files rather
    than leaving empty shells; an empty section costs tokens every session and
    tells the next agent nothing. Git remembers if the shape changes later.
-   Finish by enumerating what's left: run the guard's pattern as a **plain
-   recursive grep** (git may not track these files yet) — fill is done only
-   when it reports nothing outside `_template` files and this file.
+   Finish by enumerating what's left with a **plain recursive grep** (git
+   may not track these files yet):
+   `grep -rnE '(^|[^$])[{][{]|GENESIS[:]FILL' --include='*.md' --include='*.mdc' --include='*.yml' --include='*.yaml' .`
+   — fill is done only when it reports nothing outside `_template` files
+   and this file.
 5. **Scaffold hello-world.** The smallest runnable entry point for the chosen
    shape and stack · the test runner configured with **one passing smoke
    test** · real commands wired into `.github/workflows/ci.yml` (delete steps
    that don't apply) and `AGENTS.md` §6 · then complete `AGENTS.md`'s repo map
    from what now exists. No feature code — that's the roadmap's job (a
    pre-existing prototype ports in its named phase, not now).
-6. **Verify.** `git add -A` first — the guard greps **tracked** files and is
-   blind before the first add. Then: the test (green) · the guard command
-   from `ci.yml` locally (clean) · lint/build if wired. Never hand over red.
+6. **Verify.** `git add -A` first — `git grep` sees **tracked** files only
+   and is blind before the first add. Then: the test (green) · lint/build if
+   wired · the **bootstrap check** (clean) — `ci.yml`'s placeholder guard
+   plus the bootstrap-only markers that only this file checks (fill
+   markers, unwired CI steps):
+   `! git grep -nE '(^|[^$])[{][{]|GENESIS[:]FILL|TODO[(]ci[)]' -- '*.md' '*.mdc' '*.yml' '*.yaml' ':!*_template*' ':!GENESIS.md'`.
+   Never hand over red.
 7. **Delete `GENESIS.md`** — everything is verified green, its job is done.
-   Drop `ci.yml`'s `:!GENESIS.md` exclusion with it, and remove every
-   remaining reference to Genesis: after this step the skeleton-version line
-   in `context.md` is the fork's **only** trace of it.
+   Then `git add -A` and review `git grep -niE 'genesis|skeleton'`: the
+   project keeps **no** trace of Genesis — no name, link, or version. Remove
+   every hit that refers to Genesis; a hit that is the project's own word (a
+   blockchain's genesis block, a UI skeleton loader) stays.
 8. **Prepare the first commit.** Stage everything again (step 7 changed
    files); write the message in the chosen convention (e.g. `feat: bootstrap
    <name>`); show it. **Do not commit unless asked.**
 9. **Hand over.** What was created · the locked decisions and where each "why"
-   lives · the assumption ledger · the recommended next step.
+   lives · the assumption ledger · the recommended next step · publishing:
+   create an empty repo on their host, add it as `origin`, push.
 
 > The protocol ends here. From the next session on, the project speaks for
 > itself: read `AGENTS.md` + the memory bank and continue. That is the whole

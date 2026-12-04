@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-**Forked Genesis to start your own project? Read
+**Cloned Genesis to start your own project? Read
 [`GENESIS.md`](./GENESIS.md) first — everything below is for developing
 Genesis itself.**
 

@@ -29,7 +29,7 @@ loop. See `conventions.md` §Testing.
 
 <!-- GENESIS:FILL — name the chosen test runner below -->
 
-- The runner is stack-specific ({{TEST_RUNNER}} — chosen at bootstrap); its
+- The runner is stack-specific ({{TEST_RUNNER}}); its
   command lives in `AGENTS.md` §6 and `.github/workflows/ci.yml`.
 - Tests are part of the Definition of Done — run `review-own-diff` and
   `wrap-session` before calling a change complete.

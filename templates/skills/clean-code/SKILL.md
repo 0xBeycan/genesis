@@ -25,7 +25,7 @@ Always, while writing or changing code — independent of stack or lane.
 
 ## Notes
 
-This is the always-on baseline. Project-type skills (added after the interview)
+This is the always-on baseline. Project-type skills (added for the chosen stack)
 layer stack-specific conventions on top — they refine these rules, never relax
 them.
 

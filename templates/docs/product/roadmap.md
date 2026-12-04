@@ -2,13 +2,13 @@
 
 Legend: `[ ]` todo · `[~]` in progress · `[x]` done
 
-## Phase 0 — Foundation (bootstrap completes this)
+## Phase 0 — Foundation
 
 <!-- GENESIS:FILL — tick every box below at MATERIALIZE (bootstrap itself does
 this work), then delete this comment. -->
 
 - [ ] Governance in place: rules, docs tree, memory bank
-- [ ] Interview done; placeholders filled; `LICENSE` written
+- [ ] Vision, stack and roadmap recorded; `LICENSE` written
 - [ ] Hello-world scaffold with one passing smoke test
 - [ ] Real CI commands wired (`.github/workflows/ci.yml` ↔ `AGENTS.md` §6)
 

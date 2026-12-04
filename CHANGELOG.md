@@ -1,8 +1,33 @@
 # Changelog — Genesis skeleton
 
-Versions of the **skeleton itself**, so a forked project knows what it diverged
-from and can cherry-pick upstream improvements. Forks: keep this file as-is (or
-delete it); your own history lives in `docs/memory/progress.md`.
+Versions of the **skeleton itself** — the workshop's record of what changed in
+`templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
+sweeps this file with the rest of the workshop.
+
+## v0.10.0 — 2026-12-04
+
+- **Zero-trace bootstrap**
+  ([ADR-0010](docs/architecture/adr/0010-zero-trace-bootstrap.md)): a
+  materialized project no longer names, links, or versions Genesis
+  anywhere. `context.md`'s skeleton-version line is gone (it supersedes
+  v0.9.0's single-trace policy), and so are the Genesis mentions that
+  survived a guard-clean fill: the `AGENTS.md` banner, the `SECURITY.md`
+  hint, `skills/README.md`, `ponytail`'s notes, and the `ci.yml` guard
+  regex. "Skeleton" wording and process-doc lines that narrated the
+  bootstrap (echo-TODO CI, "configured at bootstrap", "after the
+  interview") now state present project facts.
+- **Bootstrap-only checks live in `GENESIS.md`.** `ci.yml`'s guard keeps only
+  the double-brace check (still useful afterwards: an unfinished
+  `_template` copy fails CI). The fill-marker and unwired-CI (`TODO(ci)`)
+  checks, plus the `GENESIS.md` self-exclusion, are the Verify step's
+  "bootstrap check". After `GENESIS.md` is deleted, a reviewed
+  `git grep -niE 'genesis|skeleton'` confirms that nothing of Genesis is
+  left (the project's own uses of those words stay).
+- **Clone is the only entry route.** README: clone (or ZIP) → "Follow
+  `GENESIS.md`" → push to a new empty repo. A fork or GitHub template copy
+  keeps a permanent link to Genesis. MATERIALIZE step 1 always re-inits
+  `.git/`; the hand-over tells the user how to publish.
+- `ponytail` ships its upstream MIT `LICENSE`.
 
 ## v0.9.0 — 2026-07-17
 

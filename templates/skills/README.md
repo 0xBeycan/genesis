@@ -20,7 +20,7 @@ skills/
 
 ## Built-in (general, project-agnostic)
 
-These ship with the Genesis skeleton and apply to any project:
+These apply to any project:
 
 - **`wrap-session`** — the end-of-session ritual: update the memory bank, run the
   Definition of Done. The rot-guard for the vibe lane.
@@ -51,16 +51,16 @@ frontmatter `description` is loaded until a skill is actually needed
 - **Claude Code** — symlink each skill folder into `.claude/skills/`
   (`ln -s ../../skills/<name> .claude/skills/<name>`), and the
   `UserPromptSubmit` hook in `.claude/settings.json` injects the always-on
-  skill (`ponytail`) into every prompt. **Ships pre-wired** in the skeleton
-  for every built-in skill.
+  skill (`ponytail`) into every prompt. **Pre-wired** for every built-in
+  skill.
 - **Cursor** — `.cursor/rules/000-start-here.mdc` (alwaysApply) names the
-  always-on skill and points here. **Ships pre-wired** in the skeleton.
+  always-on skill and points here. **Pre-wired.**
 - **Other tools** — their native skill/rule location, pointing back here;
   generated on demand for tools actually in use (`AGENTS.md` §7).
 
 Re-run/update the wiring whenever a skill is added or removed.
 
-## Project-specific (added after the interview)
+## Project-specific (added for the chosen stack)
 
 Once the stack and project type are known, the agent should **research and add
 skills that fit this project** — from public skill registries or the web — as

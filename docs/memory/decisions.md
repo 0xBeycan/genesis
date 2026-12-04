@@ -2,6 +2,12 @@
 
 > One short line per locked decision, newest on top, linking its ADR.
 
+- Zero-trace bootstrap (v0.10.0): a materialized project names, links, or
+  versions Genesis nowhere (version line dropped, supersedes single-trace);
+  bootstrap-only checks live in `GENESIS.md`, `ci.yml` keeps only the
+  double-brace guard; clone is the only entry route (template and fork
+  rejected: both keep a permanent link); `ponytail` ships its MIT `LICENSE` →
+  [ADR-0010](../architecture/adr/0010-zero-trace-bootstrap.md)
 - Dogfood recalibration (v0.9.0): build-first spine, understand-don't-vet
   DREAM (market research deferred to development), plan-mode interview,
   options-form questions for every founder, propose-don't-transcribe,

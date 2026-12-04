@@ -4,11 +4,6 @@
 > entry file (`CLAUDE.md`, `.cursor/rules/*`, etc.) is a thin pointer to this
 > one. **If a rule changes, change it here** — others reference it, never
 > duplicate.
->
-> Scaffolded from the [Genesis](https://github.com/0xBeycan/genesis)
-> skeleton. Fields written as `{{...}}` and blocks marked `<!-- GENESIS:FILL -->`
-> are completed during the Genesis interview (see `GENESIS.md`). Remove this
-> banner once the project is set up.
 
 ## 0. Language policy (mandatory)
 
@@ -47,7 +42,7 @@ Full ritual in `docs/process/ai-session-protocol.md`.
 - **Module boundaries:** domains don't import each other; shared contracts live
   in one place. Small, single-responsibility files.
 - **Test-first, both lanes:** the stack-appropriate test runner is configured
-  at bootstrap and stays green. Behavior-changing code starts from a failing
+  from day one and stays green. Behavior-changing code starts from a failing
   test — in every lane. Details: `docs/process/conventions.md` §Testing.
 - **Definition of Done is a gate:** `docs/process/definition-of-done.md`.
 - **Two lanes, shared invariants:** work runs in a **vibe** or a **spec** lane
@@ -112,12 +107,12 @@ Portable, tool-agnostic capabilities live in `skills/` (see `skills/README.md`).
 Built-in general skills: `wrap-session`, `write-adr`, `review-own-diff`,
 `clean-code`, `write-tests`, `ideate` (option space before big decisions),
 `ponytail` (minimal code — always on).
-Project-specific skills are researched and added after the interview based on
-the stack/project type.
+Project-specific skills are researched and added based on the stack/project
+type.
 
 Skills are also **wired natively per tool in use** so descriptions load lazily
-instead of depending on this section being read — pre-wired in the skeleton for
-the default tools (§7), added on demand for any other tool. Per-tool mechanism:
+instead of depending on this section being read — pre-wired for the default
+tools (§7), added on demand for any other tool. Per-tool mechanism:
 `skills/README.md` §Wiring.
 
 ## 9. MCP & external tools
