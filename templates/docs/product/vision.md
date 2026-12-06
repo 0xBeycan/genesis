@@ -21,8 +21,8 @@
 ## Market
 
 <!-- Living form — starts empty. Competitor research happens
-during development (spec lane) to diversify and decide features; give each
-row a source + date. -->
+during development (spec lane) to inform the user's feature decisions; give
+each row a source + date. -->
 
 | Alternative | What they do well | Gap / weakness | Our angle |
 | ----------- | ----------------- | -------------- | --------- |

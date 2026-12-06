@@ -7,32 +7,37 @@ description: Drive a change with tests. Use whenever you add or change behavior 
 
 ## When to use
 
-Any time behavior changes — a new feature, a bug fix, a refactor that needs a
-safety net. Test-first in **both** lanes: the failing test comes before the
-code. An agent has no gut feeling for regressions; the test is its feedback
+Any time behavior changes — a new feature, a bug fix: test-first in **both**
+lanes, the failing test comes before the code. A refactor, or a rebuild that
+keeps the job the same, gets tests that pin the accepted behavior and pass
+before and after the change; there no test fails first. An agent has no gut feeling for regressions; the test is its feedback
 loop. See `conventions.md` §Testing.
 
 ## Steps
 
 1. **Find the behavior.** What observable outcome or contract should hold? For a
-   bug, reproduce it as a failing assertion first.
+   bug, reproduce it as a failing assertion first, then map every case the
+   same cause reaches (for behavior users rely on, every input shape against
+   the accepted version's results) and pin those too.
 2. **Pick the level** — unit / integration / e2e-contract, per the level guide
    in `conventions.md` §Testing.
 3. **Write the test against behavior, not implementation** — assert outcomes
    and contracts, not internals (adapter → contract test; rules in
    `conventions.md` §Testing).
 4. **Watch it fail** for the right reason (red) before writing the code.
-5. **Implement** the smallest change that makes it pass (green).
+5. **Implement** the change that fixes the cause for every pinned case in one
+   pass (green) — the smallest such change, not the smallest one that turns
+   only the reported case green.
 6. **Run the tests the change affects** (the runner's affected-test mode where
    the stack has one) — no skipped or flaky tests left behind. The full suite
-   runs before a release (and in CI where the project has one).
+   runs where `definition-of-done.md` (Tests) says.
 
 ## Notes
 
 <!-- GENESIS:FILL — name the chosen test runner below -->
 
-- The runner is stack-specific ({{TEST_RUNNER}}); its
-  command lives in `AGENTS.md` §6 (and `.github/workflows/ci.yml` when the
-  project has CI).
+- The runner is stack-specific ({{TEST_RUNNER}}); its affected-test and
+  full-suite commands live in `AGENTS.md` §6 (the full-suite one also in
+  `.github/workflows/ci.yml` when the project has CI).
 - Tests are part of the Definition of Done — run `review-own-diff` and
   `wrap-session` before calling a change complete.

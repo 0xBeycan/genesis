@@ -5,6 +5,9 @@
 Accepted — amended by [ADR-0009](0009-dogfood-recalibration.md) after the
 first dogfood run: the question form (options, not prose batches), the fork
 trace (single home; no adoption-seed ADR), and the ADR numbering changed.
+Amended by [ADR-0016](0016-working-rules-follow-the-owner.md): the founding
+engineer replaces the founding CTO, each challenge is made once, and the go
+at CONFIRM is asked on a plan.
 
 ## Context
 

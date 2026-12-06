@@ -10,8 +10,9 @@ Genesis is two things:
    bank, portable skills, and a templated quality-gate CI. Everything a
    project starts with, shipped as templates.
 2. **A protocol** — [`GENESIS.md`](./GENESIS.md): point a coding agent at it
-   in your clone. It interviews you like a founding CTO — understands the idea,
-   challenges the scope, picks the stack (searching the web when freshness
+   in your clone. It interviews you like a founding engineer — understands the
+   idea, sharpens the scope with you, makes the stack choices the evidence
+   settles and recommends the rest (checking current sources when freshness
    matters), covers the design process — then moves the skeleton to the repo
    root, scaffolds a running hello-world with a passing test and real CI, and
    makes the first commit.

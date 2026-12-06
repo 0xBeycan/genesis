@@ -2,6 +2,10 @@
 
 > One short line per locked decision, newest on top, linking its ADR.
 
+- The skeleton's working rules follow the owner's (v0.17.0): `AGENTS.md`
+  adds to the user's instructions, never overrides them; every conflicting
+  rule, skill, hook and process doc is rewritten to the owner's rule →
+  [ADR-0016](../architecture/adr/0016-working-rules-follow-the-owner.md)
 - CI is asked at the bootstrap, never assumed (v0.16.0): no default trigger;
   none for now is a valid answer →
   [ADR-0015](../architecture/adr/0015-ci-asked-not-assumed.md)

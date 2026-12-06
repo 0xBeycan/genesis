@@ -2,6 +2,16 @@
 
 > Newest entry on top. Each entry: what changed + the **Next step**.
 
+## 2026-12-06 — Working rules follow the owner's (v0.17.0)
+
+- The skeleton told agents to act against the owner's working rules in more
+  than eighty places (ponytail in every response, a ritual every session,
+  the full suite after every change, automatic maturity gates, the CTO
+  interview). Fixed →
+  [ADR-0016](../architecture/adr/0016-working-rules-follow-the-owner.md).
+- **Next step:** the projects already started from Genesis get the
+  v0.12.0–v0.17.0 checks (v0.17.0: the same rewrites in their own copies).
+
 ## 2026-12-06 — CI asked, not assumed (v0.16.0)
 
 - Every project ran CI on every push without anyone choosing it; the

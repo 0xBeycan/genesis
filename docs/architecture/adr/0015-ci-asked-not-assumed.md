@@ -2,7 +2,8 @@
 
 ## Status
 
-Accepted
+Accepted — amended by [ADR-0016](0016-working-rules-follow-the-owner.md):
+CI is added later only at the user's word; no maturity gate adds it.
 
 ## Context
 

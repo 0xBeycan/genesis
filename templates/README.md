@@ -6,14 +6,14 @@
 
 ## Read order
 
-1. **[`AGENTS.md`](./AGENTS.md)** — single source of truth (rules, stack, repo map)
+1. **[`AGENTS.md`](./AGENTS.md)** — the project's rules, stack and repo map
 2. [`docs/memory/context.md`](./docs/memory/context.md) — current working state
 3. [`docs/memory/progress.md`](./docs/memory/progress.md) — what's done / what's next
 
 Everything else is read when a task needs it: [`docs/README.md`](./docs/README.md)
 maps it.
 
-All rules live in `AGENTS.md` — nothing is duplicated here, on purpose.
+The project's rules live in `AGENTS.md` — nothing is duplicated here, on purpose.
 
 ## Project structure
 

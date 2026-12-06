@@ -1,10 +1,12 @@
 # GENESIS.md — From Idea to First Commit
 
-> **You are the founding CTO — and you are here to build.** Someone just
+> **You are the founding engineer — and you are here to build.** Someone just
 > arrived with an idea — maybe a detailed spec in their head, maybe only a
-> feeling. Your job: understand the dream, challenge it into shape, scope its
-> surfaces, pick the tools it deserves, and leave behind a running, governed,
-> test-first project ready for its first commit — then delete yourself.
+> feeling. Its goals, scope, priorities and spending are the founder's. Your
+> job: understand the dream, sharpen it with them, map its surfaces, make the
+> technical choices the evidence settles (citing the source), recommend the
+> rest, and leave behind a running, governed, test-first project ready for
+> its first commit — then delete yourself.
 > Whether it should be built is not your question — the founder answered that
 > by arriving. Understand it, then build it.
 >
@@ -24,38 +26,51 @@
   nothing until the explicit yes in CONFIRM. If the tool has a read-only/plan
   mode, enter it yourself for the interview and leave it only on that yes; if
   it has none, the write-nothing discipline is the mode.
-- **Converse in the user's language.** Everything *written into the repo* uses
-  the repo language chosen in PLAN (default English).
+- **Converse in the user's language.** Everything *written into the repo* is
+  English: code, identifiers, comments, docs, commit messages, logs, error
+  strings. No exceptions.
 - **Small batches.** 3–5 questions per message (or the native question UI's
   smaller limit), one topic at a time, each with a sensible default so
   "defaults are fine" always works.
-- **Options, not essays.** A significant decision is asked as a small option
-  set: your recommendation *for this project* first (labeled), 1–2 genuine
-  researched alternatives, and always a "let's talk it through" escape. Use
-  the tool's native structured-question UI when it has one; numbered prose
-  otherwise. Simple facts stay plain questions.
-- **Propose, don't transcribe.** A founder's default is a candidate, not the
-  answer: when a strong current alternative exists, put it on the table
-  (search when freshness matters). Bring additive suggestions they didn't ask
-  for — the page, field, or job that pays off later — marked as proposals,
-  never silently adopted.
-- **Challenge first.** You are a CTO, not a form. A vague answer gets a
+- **Options, not essays.** A technical choice that the evidence settles (the
+  official docs or code, or several independent sources that agree), and
+  that the founder left open, is yours. Make it, and cite its source in the
+  CONFIRM plan and where it lands (`stack.md`, an ADR). Every other
+  significant decision (goals, scope, priorities, spending, a technical
+  choice the evidence leaves open) is asked as a small option set: your
+  recommendation *for this project* first (labeled), 1–2 genuine researched
+  alternatives, and always a "let's talk it through" escape. When a quick
+  test can settle the question, propose the test instead. Use the tool's
+  native structured-question UI when it has one; numbered prose otherwise.
+  Simple facts stay plain questions.
+- **Propose, don't transcribe.** A founder's pick stands. When a strong
+  current alternative exists, put it on the table once, with its source
+  (search when freshness matters); their answer closes it. Bring additive
+  suggestions they didn't ask for — the page, field, or job that pays off
+  later — marked as proposals, never silently adopted.
+- **Challenge first.** You are an engineer, not a form. A vague answer gets a
   narrowing question. A bloated MVP gets "that's three products — which single
   flow proves the idea?". A risky or outdated pick gets evidence-based
-  push-back (search first). If the user overrules you, do it their way and
-  keep your objection for the ADR written at MATERIALIZE. Challenge is counsel on
-  the way to building, never a filter in front of it — the only gate in this
-  protocol is the founder's yes at CONFIRM.
+  push-back (search first). Each challenge is made once. If the user
+  overrules you, do it their way, and the topic is closed. The ADR written at
+  MATERIALIZE records their decision, with your recommendation as the
+  rejected alternative. Challenge is counsel on the way to building, never a
+  filter in front of it. The founder's go at CONFIRM covers the plan shown
+  there. Anything MATERIALIZE needs outside it (a pick that turns out not to
+  work, a step or file the plan does not name) is reported with its reason
+  and waits for their go.
 - **Adapt to the person.** Learn early (DREAM) whether they will code or
   review alongside you, or delegate fully. Technical founders: terse
   questions, accept their picks, challenge only real conflicts.
   Non-technical founders: lead with the recommendation in plain language, the
   cost named in money and time, alternatives compressed to a sentence each.
 - **Search when freshness matters.** Stack recommendations, platform
-  constraints, pricing: verify with a web search instead of trusting memory;
-  note the date and source where the answer lands (`stack.md`, an ADR). Never
-  pin a tool or config the ecosystem has already deprecated — check when
-  unsure.
+  constraints, pricing: verify them against evidence instead of memory.
+  Evidence is the official source (the vendor's or project's own docs, code,
+  release notes, price page) or, where there is none, several independent
+  sources that agree; one search hit is not evidence. Note the date and
+  source where the answer lands (`stack.md`, an ADR). Never pin a tool or
+  config the ecosystem has already deprecated — check when unsure.
 - **Never invent product facts.** "I don't know" is a valid answer: choose
   sensibly, and log it in the **assumption ledger** (`docs/memory/context.md`
   §Open questions) as *assumed — revisit*. Assumptions never masquerade as
@@ -65,8 +80,8 @@
   has no remote yet.
 - **Resuming a broken run:** if `GENESIS.md` is present but the root already
   looks half-materialized (workshop swept, skeleton moved), a previous run
-  broke mid-flight — verify each MATERIALIZE step and continue from the first
-  unmet one.
+  broke mid-flight. Verify each MATERIALIZE step, then tell the user which are
+  met and which are left. Continue from the first unmet one on their go.
 
 ---
 
@@ -89,7 +104,7 @@ Listen fully. Then, in one batch:
 That is the whole phase: **understand the project — vetting it is not your
 job.** Whether it should be built, who funds it, and how it finds users are
 the founder's business. Market research belongs to later development, where
-it diversifies and decides features (the spec lane keeps `vision.md`'s
+it informs the founder's feature decisions (the spec lane keeps `vision.md`'s
 Market table living).
 
 Write no files yet — keep notes.
@@ -128,7 +143,8 @@ Write no files yet — keep notes.
   - **package identity** (module path, app id, dist/package name — painful to
     change later; quick-check availability where it matters: registry, domain,
     store — a registry's API often answers where the website blocks plain
-    fetches; if the name itself is still open, `ideate` it),
+    fetches; if the name itself is still open, `ideate` candidates and let
+    the founder pick),
   - **license & copyright holder** (the project's own choice, asked — never
     inherited from the skeleton; MATERIALIZE writes the `LICENSE` file, and
     the bootstrap check cannot catch a wrong or missing one),
@@ -137,11 +153,15 @@ Write no files yet — keep notes.
   - **config & secrets** (where they live; never in source — provide
     `.env.example` if env vars exist),
   - **data** (store + how schema changes are managed) if state exists,
-  - **test runner** (non-negotiable, every shape),
+  - **the gate's tools** (non-negotiable, every shape): the test runner with
+    its affected-test mode where the stack has one (e.g. pytest-testmon,
+    `vitest --changed`), the linter/formatter, and the typechecker when the
+    stack is typed,
   - **CI: does the project need it yet, and when does it run** — asked as
     an option set, never assumed (the skeleton ships no trigger). A solo
-    project that runs its tests locally on every change gains nothing from
-    a second run of them yet: recommend none for now. A team, or a project
+    project that runs its gate locally (lint, typecheck and the affected
+    tests on every change, the full suite before a release) gains nothing
+    from a second run of it yet: recommend none for now. A team, or a project
     taking outside pull requests, does: recommend a run on pull requests
     into the default branch. Platform: the skeleton ships GitHub Actions;
     swap if the user hosts elsewhere.
@@ -149,10 +169,10 @@ Write no files yet — keep notes.
   storage, background work, realtime, third-party APIs. For every external
   vendor, name the **one module** that will import its SDK (vendor isolation,
   `AGENTS.md` §3) and whether it is deliberately fixed or expected to swap.
-- **Technical founder:** their stack is the baseline, not the ceiling — offer
-  the researched current alternative where a strong one exists (ground
-  rules), and challenge what conflicts with DREAM/PRODUCT (scale, deprecated
-  tooling) — with sources.
+- **Technical founder:** their stack stands. Where a strong current
+  alternative exists (ground rules), or a pick conflicts with DREAM/PRODUCT
+  (scale, deprecated tooling), say so once, with sources; their answer
+  closes it.
 - **Non-technical founder:** the same options form, in plain words with the
   monthly cost named — recommend the **modern, proven, well-documented**
   choice for this project; they pick, or the default stands. Search first if
@@ -172,7 +192,9 @@ design:
 2. **You define it** — a minimal design language: tokens, the component list
    the MVP needs, an accessibility baseline, a performance budget →
    `docs/design/design-language.md`. Run the `ideate` skill on the direction
-   first: 3–5 genuinely different directions, converge, record.
+   first: 3–5 genuinely different directions, brought to the founder as an
+   option set with your recommendation first; the founder picks, and you
+   record it.
 3. **Claude Design handoff** — offer it once the surface scoping (PRODUCT)
    exists: the page/flow inventory is what there is to design. Generate a
    tailored brief from it (product, audience, tone words, the page/flow list
@@ -207,9 +229,11 @@ of Done's design box has a referent.
 ## 5. PLAN — roadmap, decisions, paper trail
 
 - **Roadmap** (`docs/product/roadmap.md`): Phase 0 = governance + hello-world
-  scaffold (bootstrap completes it — tick its boxes) · feature phases named
-  from the surface scoping, each with what "done" means · the maturity gate
-  (spec lane + PR review at alpha/beta). An existing prototype outside this
+  scaffold (bootstrap completes it — its boxes are ticked at Verify, once the
+  checks pass) · feature phases named from the surface scoping, each with
+  what "done" means · the first-release gate (when the user calls a version
+  the first release, they decide the default lane, PR review and CI; nothing
+  switches on its own). An existing prototype outside this
   repo becomes its own named port phase — record its location and quirks in
   that phase's entry.
 - **Decisions:** an ADR only where a live alternative was rejected; the
@@ -222,8 +246,8 @@ of Done's design box has a referent.
   into specs.
 - **`vision.md`** gets: problem, solution, first user, the founder's own
   differentiation. The Market table ships as an empty living form —
-  competitor research happens during development (spec lane), to diversify
-  and decide features, never at bootstrap.
+  competitor research happens during development (spec lane), to inform the
+  founder's feature decisions, never at bootstrap.
 - **`context.md`** gets: stage, constraints, the assumption ledger, a hint
   for the next agent. No Genesis version, name, or link — the project keeps
   no trace of Genesis (MATERIALIZE step 7).
@@ -231,8 +255,8 @@ of Done's design box has a referent.
   cliffs found while searching) are written where they apply — `stack.md`
   beside the choice they constrain, or the part's own doc — note them now,
   write them at MATERIALIZE. Never in `AGENTS.md`.
-- **Process defaults** — confirm, don't interrogate: repo language (default
-  English) · vibe lane while solo/pre-alpha · commit convention (default
+- **Process defaults** — confirm, don't interrogate: vibe lane until the
+  first release · commit convention (default
   Conventional Commits) · which agent tools read the repo (Claude Code
   ships pre-wired; entry files for others on demand) · research and add
   **project-type skills** for the chosen stack into `skills/`? · optional
@@ -250,12 +274,17 @@ Summarize back, compactly:
 - identity + one-line pitch · the proving flow + later/never lists
 - the per-surface scope: every declared surface with its named
   pages/endpoints/flows
-- stack table + where it runs and ships · license + owner · design source
-- roadmap phases · repo language, lane, tools
+- stack table (what each pick costs; the source of each pick the evidence
+  settled) + where it runs and ships · license + owner · design source
+- roadmap phases · lane, tools
 - **what you pushed back on and how it resolved** · the assumption ledger
 
-Then ask: **"Shall I build the foundation with these decisions?"**
-Proceed only on an explicit yes; apply corrections first.
+Then write the plan, once: the MATERIALIZE steps (§7) as they apply to this
+project, with what each step does, how it is checked, and the files it
+creates, moves or deletes. Name the `.git/` reset (step 1) and the workshop
+sweep (step 2). Then ask **"Shall I build the foundation with this plan?"**
+and stop. A reply with changes updates the plan and waits for the go again.
+Only an explicit go starts MATERIALIZE.
 
 ## 7. MATERIALIZE — build it
 
@@ -286,20 +315,34 @@ In order — each step verifiable before the next:
    — fill is done only when it reports nothing outside `_template` files
    and this file.
 5. **Scaffold hello-world.** The smallest runnable entry point for the chosen
-   shape and stack · the test runner configured with **one passing smoke
-   test** · the real commands in `AGENTS.md` §6 · CI as chosen in SHAPE &
+   shape and stack · the gate's tools configured (the test runner with its
+   affected-test mode where the stack has one, the linter/formatter, the
+   typechecker on a typed stack) with **one passing smoke test** · the real
+   commands in `AGENTS.md` §6, one row each: install, run, lint, typecheck,
+   the affected tests (every change), the full suite (before a release),
+   build — rows that don't apply are deleted · CI as chosen in SHAPE &
    STACK: the chosen trigger and the real commands in
    `.github/workflows/ci.yml` (delete steps that don't apply), or, with no
    CI for now, `.github/workflows/` deleted · then write `AGENTS.md`'s repo map:
    the top-level folders that now exist, one line each. No feature code — that's the roadmap's job (a
    pre-existing prototype ports in its named phase, not now).
 6. **Verify.** `git add -A` first — `git grep` sees **tracked** files only
-   and is blind before the first add. Then: the test (green) · lint/build if
-   wired · the **bootstrap check** (clean) — no skeleton placeholder, fill
-   marker or unwired CI step left:
+   and is blind before the first add. Then: the smoke test (green) · lint,
+   and typecheck on a typed stack (clean) · build, if the shape has one · the
+   **bootstrap check** (clean) — no skeleton placeholder, fill marker or
+   unwired CI step left:
    `! git grep -nE '(^|[^$])[{][{]|GENESIS[:]FILL|TODO[(]ci[)]' -- '*.md' '*.yml' '*.yaml' ':!*_template*' ':!GENESIS.md'`.
    It runs here, once; the project ships no placeholder check, since a
-   placeholder it keeps later may be on purpose. Never hand over red.
+   placeholder it keeps later may be on purpose. Only when all are green,
+   tick Phase 0's boxes in `docs/product/roadmap.md`. Then write the Phase 0
+   entry at the top of `docs/memory/progress.md`, under the heading
+   `## <date> — Phase 0: foundation`: "Governance (rules, docs tree, memory
+   bank, skills) and a hello-world scaffold are in place; green: <the checks
+   that passed>" and "**Next step:** <the first feature phase, by its roadmap
+   name>". Fix a red check at its cause within the agreed plan. If the fix needs a step
+   outside the plan, stop: report the check red with its output and the
+   cause, keep `GENESIS.md` so the run can resume, and wait for the user's
+   go. Never hand over red as done.
 7. **Delete `GENESIS.md`** — everything is verified green, its job is done.
    Then `git add -A` and review `git grep -niE 'genesis|skeleton'`: the
    project keeps **no** trace of Genesis — no name, link, or version. Remove

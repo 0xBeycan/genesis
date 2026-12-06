@@ -4,6 +4,61 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.17.0 — 2026-12-06
+
+- **Templates follow the owner's working rules**
+  ([ADR-0016](docs/architecture/adr/0016-working-rules-follow-the-owner.md)):
+  `AGENTS.md` opens by saying its rules add to the user's own instructions
+  and never override them; `CLAUDE.md` and `README.md` call it the source of
+  the project's rules, not of all rules.
+- **Plan first; a question gets an answer:** §3 Plan first puts discussion
+  before the plan, answers a question without an edit, and reports steps
+  taken outside the plan at the end of autonomous work. The session-end
+  ritual (`AGENTS.md` §2, the session protocol, `wrap-session`, the workflow,
+  the roadmap, the docs map) is a step of an agreed plan; a session that
+  only answered questions changes no file. `CLAUDE.md` drops its
+  end-of-session bullet.
+- **`ponytail`** runs on coding tasks, from the plan through the build, not
+  in every response (the prompt hook, the skill, `AGENTS.md` §8,
+  `skills/README.md`): the plan proposes the lazy version, the output says
+  what was verified, a bug fix maps its root cause and every case first, the
+  intensity levels plan instead of shipping, and a calibration knob is the
+  user's call.
+- **Root cause, surgical changes, dead code:** test-first is scoped to
+  behavior-changing code (a refactor keeps its tests passing before and
+  after) and a bug fix maps every case its cause reaches before one fix
+  (`write-tests`, `conventions.md`, the session protocol, the workflow);
+  `review-own-diff` fixes a finding at its cause; `clean-code` shapes only
+  the code the change writes, and code left in a comment with its reason
+  stays; the Definition of Done asks every changed line to trace to the
+  request, the gate or the cause.
+- **The repo is English:** the repo-language choice is gone (`AGENTS.md` §0
+  and NEVER, `GENESIS.md`, the Definition of Done, the skills).
+- **The gate:** `AGENTS.md` §6 gains typecheck, affected-test and full-suite
+  rows; `ci.yml` runs the full suite; the full suite runs in CI, when `alpha`
+  goes into `main` and before a release, never after every change; no
+  coverage target; the vulnerability audit leaves the per-change gate; a
+  pre-commit hook runs only the per-change gate.
+- **At the user's word:** CI, hooks, PR review, required checks and update
+  bots; the alpha/beta maturity gate becomes the first-release gate the user
+  calls; slash commands and project skills are written when asked or
+  planned; a leaked secret goes to the user; escalating to the spec lane, a
+  decision met mid-build and a wrapper that grew rules are steps outside the
+  plan; `ideate` and `write-adr` recommend, and the user picks what the
+  evidence does not settle (`Proposed` until the go).
+- **Git:** a branch the user asked for ends merged into the branch work
+  happens on, which is the one pushed; release docs are checked against the
+  version just before it is published.
+- **`GENESIS.md`:** the founding engineer replaces the founding CTO; choices
+  the evidence settles are made and cited, the rest recommended; evidence is
+  the official source or several agreeing sources; the founder's picks stand
+  and each challenge is made once; CONFIRM asks the go on a plan of the
+  MATERIALIZE steps; a broken run resumes on the user's go; the gate's tools
+  (affected-test mode, linter, typechecker) are picked and scaffolded; Verify
+  ticks Phase 0 and writes its progress entry only once the checks pass, and
+  a red check that needs a step outside the plan stops the run. The
+  skeleton's roadmap ships Phase 0 unticked and `progress.md` ships empty.
+
 ## v0.16.0 — 2026-12-06
 
 - **CI is asked at the bootstrap, never assumed**

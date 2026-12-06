@@ -5,15 +5,18 @@ not a wish list.
 
 - [ ] **Spec** — spec-lane work has an up-to-date `docs/features/<name>.md`;
       vibe-lane work is recorded in `docs/memory/progress.md`.
-- [ ] **Code** — within module boundaries; comments explain "why"; repo language.
+- [ ] **Code** — within module boundaries; every changed line traces to the
+      request, the gate or the cause fixed; nothing the change made unused
+      is left behind; comments explain "why"; English.
 - [ ] **Contracts** — schemas/types exist before the code that depends on them.
 - [ ] **Lint** passes.
 - [ ] **Typecheck** passes (if the stack is typed).
 - [ ] **Tests** — a stack-appropriate runner is configured; new/changed behavior
       started from a failing test (both lanes); the tests the change affects
       pass (through the runner's affected-test mode where the stack has one);
-      the full suite runs before a release (and in CI where the project has
-      one).
+      the full suite runs when `alpha` goes into `main` (before the first
+      release: when a version is released) and in CI where the project has
+      one — not after every change.
 - [ ] **Format** applied.
 - [ ] **Security** — no secrets/PII committed or logged; authorization is
       deny-by-default; new deps vetted (`docs/process/security.md`).

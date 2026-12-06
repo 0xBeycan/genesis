@@ -12,7 +12,10 @@ from day one. The detailed companion to the
   `.env.example` with empty/placeholder values when env vars exist.
 - **Secrets come from the environment / a secret manager,** never from source.
 - **Never log a secret or PII** — see `conventions.md` §Logging & observability.
-- If a secret leaks, **rotate it first**, then scrub history.
+- If a secret leaks, **tell the user at once**: the fix is to rotate it
+  first, then scrub history. Both are the user's call — rotating acts on an
+  outside service, and scrubbing pushed history needs a force-push, which
+  the agent never does.
 
 ## Authorization & input
 
@@ -28,9 +31,10 @@ from day one. The detailed companion to the
 - **Commit the lockfile** so builds are reproducible.
 - **Pin / constrain versions;** review what a new dependency pulls in before
   adding it. Prefer fewer, well-maintained deps.
-- **Automated vulnerability + update checks** ({{scanner / audit command —
-  the ecosystem's current one}}) run with the gate from day one (in CI
-  where the project has one).
+- **Vulnerability audit** ({{scanner / audit command — the ecosystem's
+  current one}}) runs when a dependency is added or changed and with the full
+  suite (`definition-of-done.md`, Tests); it is not part of the per-change
+  gate. Update bots that open pull requests are added only when the user asks.
 - **License check** — confirm new deps' licenses are compatible with the project.
 
 ## Reporting a vulnerability
@@ -42,5 +46,7 @@ from day one. The detailed companion to the
 ## Review
 
 - Security-sensitive changes (auth, crypto, input handling, new dependency,
-  anything touching secrets) escalate to the **spec lane** and get an extra pass —
-  see `skills/review-own-diff`.
+  anything touching secrets) are named as such in the plan, which then
+  carries the **spec-lane** steps and an extra pass (`skills/review-own-diff`);
+  work that turns security-sensitive mid-way is a step outside the plan
+  (`AGENTS.md` §3).

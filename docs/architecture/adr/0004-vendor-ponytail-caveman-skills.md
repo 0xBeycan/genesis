@@ -7,7 +7,8 @@ Accepted — the `caveman` half is **superseded by
 costs tokens rather than saving them). The `ponytail` half stands, except
 adaptation 2 (the provider-independence exception), retired by
 [ADR-0007](0007-product-workshop-split.md): vendor isolation removed the
-conflict.
+conflict. Amended by [ADR-0016](0016-working-rules-follow-the-owner.md):
+`ponytail` runs on coding tasks inside Plan first, not in every response.
 
 ## Context
 
