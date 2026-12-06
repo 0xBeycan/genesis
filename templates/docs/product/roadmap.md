@@ -16,7 +16,8 @@ this work), then delete this comment. -->
 
 <!-- GENESIS:FILL — one phase per feature cluster, named from the PRODUCT
 surface scoping; each phase says what "done" means. An existing prototype
-becomes its own named port phase (location: AGENTS.md §11). -->
+becomes its own named port phase, with its location and quirks in that
+phase's entry. -->
 
 - [ ] {{...}}
 

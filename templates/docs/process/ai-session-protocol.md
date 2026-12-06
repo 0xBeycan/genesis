@@ -9,8 +9,11 @@ point here; if the ritual changes, change it here.
 1. Read `AGENTS.md` (rules, stack, repo map).
 2. Read `docs/memory/context.md` — current working state and tribal knowledge.
 3. Read `docs/memory/progress.md` — what's done / in progress / next.
-4. Read `docs/memory/decisions.md` — the "why" log.
-5. Restate the immediate goal before touching anything.
+4. Restate the immediate goal before touching anything.
+
+Nothing else is read up front: the task's own branch of `docs/` (map:
+`docs/README.md`) when it needs it, and `docs/memory/decisions.md` with the
+ADRs when it touches a past decision.
 
 ## During the session
 

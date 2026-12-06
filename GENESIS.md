@@ -205,8 +205,8 @@ of Done's design box has a referent.
   scaffold (bootstrap completes it — tick its boxes) · feature phases named
   from the surface scoping, each with what "done" means · the maturity gate
   (spec lane + PR review at alpha/beta). An existing prototype outside this
-  repo becomes its own named port phase — record its location and quirks as
-  an `AGENTS.md` §11 gotcha.
+  repo becomes its own named port phase — record its location and quirks in
+  that phase's entry.
 - **Decisions:** one `docs/memory/decisions.md` line per locked decision; an
   ADR only where a live alternative was rejected. The interview's objections
   and overrules land here too.
@@ -222,8 +222,9 @@ of Done's design box has a referent.
   for the next agent. No Genesis version, name, or link — the project keeps
   no trace of Genesis (MATERIALIZE step 7).
 - **Gotchas discovered along the way** (platform limits, API quirks, pricing
-  cliffs found while searching) are seeds for `AGENTS.md` §11 — note them now,
-  write them at MATERIALIZE.
+  cliffs found while searching) are written where they apply — `stack.md`
+  beside the choice they constrain, or the part's own doc — note them now,
+  write them at MATERIALIZE. Never in `AGENTS.md`.
 - **Process defaults** — confirm, don't interrogate: repo language (default
   English) · vibe lane while solo/pre-alpha · commit convention (default
   Conventional Commits) · which agent tools read the repo (Claude Code
@@ -281,8 +282,8 @@ In order — each step verifiable before the next:
 5. **Scaffold hello-world.** The smallest runnable entry point for the chosen
    shape and stack · the test runner configured with **one passing smoke
    test** · real commands wired into `.github/workflows/ci.yml` (delete steps
-   that don't apply) and `AGENTS.md` §6 · then complete `AGENTS.md`'s repo map
-   from what now exists. No feature code — that's the roadmap's job (a
+   that don't apply) and `AGENTS.md` §6 · then write `AGENTS.md`'s repo map:
+   the top-level folders that now exist, one line each. No feature code — that's the roadmap's job (a
    pre-existing prototype ports in its named phase, not now).
 6. **Verify.** `git add -A` first — `git grep` sees **tracked** files only
    and is blind before the first add. Then: the test (green) · lint/build if

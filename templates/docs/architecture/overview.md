@@ -1,5 +1,9 @@
 # Architecture overview
 
+> The system's shape: its parts, how they connect, its flows and principles.
+> No inventory of modules, routes or pages — the code and each part's own doc
+> hold those. This page changes only when the shape does.
+
 <!-- GENESIS:FILL — from the PRODUCT surface scoping and SHAPE & STACK -->
 
 ## Diagram

@@ -2,6 +2,15 @@
 
 > Newest entry on top. Each entry: what changed + the **Next step**.
 
+## 2026-12-06 — One home per fact (v0.13.0)
+
+- The skeleton made its always-read files grow with the project (repo map,
+  §11 gotchas, `decisions.md` read every session). Fixed with the one-home
+  rule and on-demand reading →
+  [ADR-0012](../architecture/adr/0012-one-home-per-fact.md).
+- **Next step:** the projects already started from Genesis get the v0.12.0
+  and v0.13.0 checks; the owner's coordination notes list them.
+
 ## 2026-12-06 — Owner's git flow and plan-first (v0.12.0)
 
 - Genesis compared against the owner's working rules: commit-on-ask (eight

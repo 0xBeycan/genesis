@@ -9,7 +9,9 @@
 1. **[`AGENTS.md`](./AGENTS.md)** — single source of truth (rules, stack, repo map)
 2. [`docs/memory/context.md`](./docs/memory/context.md) — current working state
 3. [`docs/memory/progress.md`](./docs/memory/progress.md) — what's done / what's next
-4. [`docs/memory/decisions.md`](./docs/memory/decisions.md) — the "why" log
+
+Everything else is read when a task needs it: [`docs/README.md`](./docs/README.md)
+maps it.
 
 All rules live in `AGENTS.md` — nothing is duplicated here, on purpose.
 

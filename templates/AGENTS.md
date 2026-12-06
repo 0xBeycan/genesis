@@ -22,7 +22,10 @@ Conversation with the user may be in any language.
 1. This file (`AGENTS.md`)
 2. `docs/memory/context.md` — current working state
 3. `docs/memory/progress.md` — done / in progress / next
-4. `docs/memory/decisions.md` — the "why" log
+
+Everything else is read when a task needs it, starting from the map in
+`docs/README.md`; `docs/memory/decisions.md` and the ADRs when a task touches
+a past decision.
 
 **At the end of every session**, update `docs/memory/progress.md` (and
 `context.md` / `decisions.md` / `docs/product/roadmap.md` when relevant).
@@ -30,7 +33,12 @@ Full ritual in `docs/process/ai-session-protocol.md`.
 
 ## 3. Golden rules
 
-- **Single source of truth:** this file. Thin wrappers everywhere else.
+- **One home per fact:** a fact is written once, where it belongs, and every
+  other place links to it: what code does in the code, a part of the project
+  in that part's own doc, the system's shape in
+  `docs/architecture/overview.md`, a rejected alternative in an ADR. This file
+  holds only what does not grow with the project (rules, the top-level map,
+  commands); other agent entry files are thin wrappers that point here.
 - **Plan first, both lanes:** before changing anything, state how you read the
   request, each step with its check, and the files it touches; then wait for
   the user's go. Follow the agreed steps; a step outside them needs the user's
@@ -81,8 +89,9 @@ Detailed companion: docs/architecture/stack.md -->
 
 ## 5. Repo map
 
-<!-- GENESIS:FILL — completed at bootstrap from the hello-world scaffold;
-extend as the structure grows -->
+<!-- GENESIS:FILL — written at bootstrap from the hello-world scaffold: the
+top-level folders only, one line each. What a folder holds lives in its own
+doc; this map changes only when a top-level folder is added or removed. -->
 
 ## 6. Commands
 
@@ -148,13 +157,3 @@ pre-generated (Claude Code: `.claude/agents/` · others: their own). -->
 - **Roles:** {{e.g. planner vs builder vs reviewer — define if used}}.
 - **Boundaries:** sub-agents obey the same invariants (§3); results are merged by
   the lead agent, which owns the memory-bank update.
-
-## 11. Non-obvious patterns / gotchas
-
-<!-- GENESIS:FILL — the highest-signal section. Capture the things an agent would
-get wrong without being told: surprising constraints, footguns, "always do X
-before Y", load-bearing files, things that look unused but aren't, an external
-prototype being ported (its location + quirks). Add to this list whenever you
-discover one. -->
-
-- {{...}}

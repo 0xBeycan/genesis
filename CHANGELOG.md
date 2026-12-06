@@ -4,6 +4,22 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.13.0 — 2026-12-06
+
+- **One home per fact; `AGENTS.md` does not grow with the project**
+  ([ADR-0012](docs/architecture/adr/0012-one-home-per-fact.md)): the §3 rule
+  replaces "Single source of truth" — a fact is written once, where it
+  belongs, and everything else links to it; `AGENTS.md` holds only rules,
+  the top-level map and commands.
+- The repo map lists top-level folders only. `AGENTS.md` §11 (gotchas) is
+  gone; `GENESIS.md` writes search findings into `stack.md` or the part's
+  doc, and a prototype's quirks into its port phase.
+- A session reads `AGENTS.md`, `context.md` and `progress.md` up front; the
+  rest of `docs/`, `decisions.md` and the ADRs included, when its task needs
+  them (`AGENTS.md` §2, the session protocol, `README.md`).
+- `overview.md` states the shape, its flows and principles, never an
+  inventory.
+
 ## v0.12.0 — 2026-12-06
 
 - **Commit and push after verification; plan first**

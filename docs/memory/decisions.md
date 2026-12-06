@@ -2,6 +2,11 @@
 
 > One short line per locked decision, newest on top, linking its ADR.
 
+- One home per fact (v0.13.0): `AGENTS.md` holds only what does not grow
+  with the project; repo map top-level only; §11 gotchas removed; a session
+  reads `AGENTS.md`, `context.md`, `progress.md` up front, the rest on demand;
+  `overview.md` is shape, not inventory →
+  [ADR-0012](../architecture/adr/0012-one-home-per-fact.md)
 - Git and plan-first (v0.12.0): commit and push after verification (the
   owner's git flow) replaces commit-on-ask; a plan and the user's go in both
   lanes; the test gate is the affected tests, the full suite in CI and before
