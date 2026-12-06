@@ -3,7 +3,8 @@
 
 name: ci
 
-on: [push, pull_request]
+# GENESIS:FILL — the `on:` trigger chosen in SHAPE & STACK; with no CI for
+# now, .github/workflows/ is deleted instead.
 
 jobs:
   quality-gate:

@@ -46,7 +46,7 @@ Tests are mandatory, not optional. The runner is stack-specific; the discipline
 is not.
 
 - **The runner** — `{{TEST_RUNNER}}`, chosen for the stack. Its command lives
-  in `AGENTS.md` §6 and `.github/workflows/ci.yml`.
+  in `AGENTS.md` §6 (and `.github/workflows/ci.yml` when the project has CI).
 - **Test-first, both lanes.** Write a failing test (or executable acceptance
   check) before the code that satisfies it — in the vibe lane too. An agent has
   no gut feeling for regressions; the failing test is its feedback loop.

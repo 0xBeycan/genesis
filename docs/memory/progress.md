@@ -2,6 +2,15 @@
 
 > Newest entry on top. Each entry: what changed + the **Next step**.
 
+## 2026-12-06 — CI asked, not assumed (v0.16.0)
+
+- Every project ran CI on every push without anyone choosing it; the
+  interview asked only for the platform. Fixed →
+  [ADR-0015](../architecture/adr/0015-ci-asked-not-assumed.md).
+- **Next step:** unchanged — the projects already started from Genesis get
+  the v0.12.0–v0.16.0 checks (v0.16.0: does the project need its CI, and on
+  which trigger).
+
 ## 2026-12-06 — The placeholder check at the bootstrap only (v0.15.0)
 
 - Every project kept a CI step that failed on any double-brace placeholder

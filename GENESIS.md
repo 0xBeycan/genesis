@@ -138,8 +138,13 @@ Write no files yet — keep notes.
     `.env.example` if env vars exist),
   - **data** (store + how schema changes are managed) if state exists,
   - **test runner** (non-negotiable, every shape),
-  - CI platform (the skeleton ships GitHub Actions; swap if the user hosts
-    elsewhere).
+  - **CI: does the project need it yet, and when does it run** — asked as
+    an option set, never assumed (the skeleton ships no trigger). A solo
+    project that runs its tests locally on every change gains nothing from
+    a second run of them yet: recommend none for now. A team, or a project
+    taking outside pull requests, does: recommend a run on pull requests
+    into the default branch. Platform: the skeleton ships GitHub Actions;
+    swap if the user hosts elsewhere.
 - **Shape-typical extras** — ask only when implied: auth, billing, file
   storage, background work, realtime, third-party APIs. For every external
   vendor, name the **one module** that will import its SDK (vendor isolation,
@@ -282,8 +287,10 @@ In order — each step verifiable before the next:
    and this file.
 5. **Scaffold hello-world.** The smallest runnable entry point for the chosen
    shape and stack · the test runner configured with **one passing smoke
-   test** · real commands wired into `.github/workflows/ci.yml` (delete steps
-   that don't apply) and `AGENTS.md` §6 · then write `AGENTS.md`'s repo map:
+   test** · the real commands in `AGENTS.md` §6 · CI as chosen in SHAPE &
+   STACK: the chosen trigger and the real commands in
+   `.github/workflows/ci.yml` (delete steps that don't apply), or, with no
+   CI for now, `.github/workflows/` deleted · then write `AGENTS.md`'s repo map:
    the top-level folders that now exist, one line each. No feature code — that's the roadmap's job (a
    pre-existing prototype ports in its named phase, not now).
 6. **Verify.** `git add -A` first — `git grep` sees **tracked** files only

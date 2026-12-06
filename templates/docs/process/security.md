@@ -29,7 +29,8 @@ from day one. The detailed companion to the
 - **Pin / constrain versions;** review what a new dependency pulls in before
   adding it. Prefer fewer, well-maintained deps.
 - **Automated vulnerability + update checks** ({{scanner / audit command —
-  the ecosystem's current one}}) wired into CI from day one.
+  the ecosystem's current one}}) run with the gate from day one (in CI
+  where the project has one).
 - **License check** — confirm new deps' licenses are compatible with the project.
 
 ## Reporting a vulnerability

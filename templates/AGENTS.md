@@ -89,8 +89,8 @@ doc. This map changes only when a top-level folder is added or removed.
 
 ## 6. Commands
 
-These mirror `.github/workflows/ci.yml`; when a command changes, change both
-together.
+When the project has CI, `.github/workflows/ci.yml` mirrors these; when a
+command changes, change both together.
 
 <!-- GENESIS:FILL — filled at bootstrap (hello-world scaffold). -->
 

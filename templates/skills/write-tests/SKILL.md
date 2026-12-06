@@ -25,13 +25,14 @@ loop. See `conventions.md` §Testing.
 5. **Implement** the smallest change that makes it pass (green).
 6. **Run the tests the change affects** (the runner's affected-test mode where
    the stack has one) — no skipped or flaky tests left behind. The full suite
-   runs in CI and before a release.
+   runs before a release (and in CI where the project has one).
 
 ## Notes
 
 <!-- GENESIS:FILL — name the chosen test runner below -->
 
 - The runner is stack-specific ({{TEST_RUNNER}}); its
-  command lives in `AGENTS.md` §6 and `.github/workflows/ci.yml`.
+  command lives in `AGENTS.md` §6 (and `.github/workflows/ci.yml` when the
+  project has CI).
 - Tests are part of the Definition of Done — run `review-own-diff` and
   `wrap-session` before calling a change complete.

@@ -4,6 +4,18 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.16.0 — 2026-12-06
+
+- **CI is asked at the bootstrap, never assumed**
+  ([ADR-0015](docs/architecture/adr/0015-ci-asked-not-assumed.md)): SHAPE &
+  STACK asks whether the project needs CI yet and when it runs, with a
+  recommendation (none for now when solo; on pull requests into the default
+  branch for a team or outside pull requests). The skeleton's `ci.yml` ships
+  a fill marker instead of `on: [push, pull_request]`; with no CI,
+  MATERIALIZE deletes `.github/workflows/`. `AGENTS.md` §6, `automation.md`,
+  the Definition of Done, `conventions.md`, `security.md`, the roadmap, the
+  progress seed and `write-tests` speak of CI only where the project has one.
+
 ## v0.15.0 — 2026-12-06
 
 - **The placeholder check runs once, at the bootstrap**

@@ -2,6 +2,9 @@
 
 > One short line per locked decision, newest on top, linking its ADR.
 
+- CI is asked at the bootstrap, never assumed (v0.16.0): no default trigger;
+  none for now is a valid answer →
+  [ADR-0015](../architecture/adr/0015-ci-asked-not-assumed.md)
 - The placeholder check runs once, at the bootstrap (v0.15.0): the skeleton's
   `ci.yml` ships none; `GENESIS.md` step 6 owns it →
   [ADR-0014](../architecture/adr/0014-placeholder-check-at-bootstrap-only.md)

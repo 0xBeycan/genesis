@@ -12,7 +12,8 @@ not a wish list.
 - [ ] **Tests** — a stack-appropriate runner is configured; new/changed behavior
       started from a failing test (both lanes); the tests the change affects
       pass (through the runner's affected-test mode where the stack has one);
-      the full suite runs in CI and before a release.
+      the full suite runs before a release (and in CI where the project has
+      one).
 - [ ] **Format** applied.
 - [ ] **Security** — no secrets/PII committed or logged; authorization is
       deny-by-default; new deps vetted (`docs/process/security.md`).

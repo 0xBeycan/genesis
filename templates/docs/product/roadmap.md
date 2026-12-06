@@ -10,7 +10,8 @@ this work), then delete this comment. -->
 - [ ] Governance in place: rules, docs tree, memory bank
 - [ ] Vision, stack and roadmap recorded; `LICENSE` written
 - [ ] Hello-world scaffold with one passing smoke test
-- [ ] Real CI commands wired (`.github/workflows/ci.yml` ↔ `AGENTS.md` §6)
+- [ ] CI as chosen at the bootstrap: the trigger and real commands in
+      `.github/workflows/ci.yml` (↔ `AGENTS.md` §6), or none for now
 
 ## Phase 1+ — Features (vibe lane default)
 
@@ -24,7 +25,8 @@ phase's entry. -->
 ## Maturity gate — at alpha/beta
 
 - [ ] Switch the **default lane to spec** + adopt **PR review** ceremony
-- [ ] CI becomes a required, blocking gate on the default branch
+- [ ] CI (added now if there is none) becomes a required, blocking gate on
+      the default branch
 
 ---
 
