@@ -70,4 +70,4 @@ is not.
 
 - Convention: {{COMMIT_CONVENTION}} _(default: Conventional Commits)_.
 - Branch naming: {{branch convention}}.
-- **Commit only when the user asks.**
+- Commit, push, branch and PR flow: `AGENTS.md` §3 (Git).

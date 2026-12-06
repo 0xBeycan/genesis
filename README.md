@@ -14,7 +14,7 @@ Genesis is two things:
    challenges the scope, picks the stack (searching the web when freshness
    matters), covers the design process — then moves the skeleton to the repo
    root, scaffolds a running hello-world with a passing test and real CI, and
-   leaves the first commit prepared.
+   makes the first commit.
 
 Everything outside `templates/` is the **workshop**: how Genesis itself is
 developed.
@@ -49,8 +49,7 @@ docs/          ← Genesis's own memory bank + ADRs
 3. It interviews you in plan/read-only mode, then — on your explicit yes —
    starts a fresh git history, sweeps the workshop files, moves `templates/`
    to the repo root, fills the placeholders, and scaffolds a verified
-   hello-world, leaving your project's own foundation with the first commit
-   prepared.
+   hello-world, leaving your project's own foundation in its first commit.
 4. Create an empty repository on your host, add it as `origin`, and push.
 
 Nothing in the finished project points back to Genesis: no name, link,

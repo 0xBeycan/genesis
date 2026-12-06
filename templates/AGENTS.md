@@ -31,6 +31,18 @@ Full ritual in `docs/process/ai-session-protocol.md`.
 ## 3. Golden rules
 
 - **Single source of truth:** this file. Thin wrappers everywhere else.
+- **Plan first, both lanes:** before changing anything, state how you read the
+  request, each step with its check, and the files it touches; then wait for
+  the user's go. Follow the agreed steps; a step outside them needs the user's
+  go first.
+- **Git:** work and commit on the checked-out branch; no new branch or worktree
+  unless the user asks. After each verified commit, push when the branch
+  already tracks a remote; a branch with no remote is pushed only when the user
+  says so. Never force-push; open a PR only when asked. The default branch is
+  `main`: work happens there until the user calls a version the first release,
+  then on `alpha` (opened from `main`), which goes into `main` only when the
+  user says so. A release comes last: everything that names or describes the
+  version is updated and committed before it.
 - **Spec in the spec lane:** spec-lane work starts from `docs/features/<name>.md`;
   vibe-lane work records intent and outcome in `docs/memory/progress.md`.
 - **ADR when an alternative was rejected** (or the decision will tempt a future
@@ -47,7 +59,7 @@ Full ritual in `docs/process/ai-session-protocol.md`.
 - **Definition of Done is a gate:** `docs/process/definition-of-done.md`.
 - **Two lanes, shared invariants:** work runs in a **vibe** or a **spec** lane
   (`docs/process/workflow.md`). Every golden rule and NEVER item here holds in
-  **both** — the lanes differ only in upfront ceremony (spec, plan,
+  **both** — the lanes differ only in upfront ceremony (spec,
   ADR-before-code, PR review), never in the rules.
 - **Comments explain "why", not "what"** — in the repo language only.
 
@@ -59,7 +71,6 @@ Full ritual in `docs/process/ai-session-protocol.md`.
 - Build a contract-dependent part before its contract exists.
 - Break module boundaries.
 - Write behavior-changing code before its failing test.
-- Auto-commit without being asked.
 
 ## 4. Tech stack
 

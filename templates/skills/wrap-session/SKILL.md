@@ -16,7 +16,7 @@ code.
 Run the **End of session** checklist in
 `docs/process/ai-session-protocol.md` — that file is the canonical copy of the
 ritual (memory-bank update, progress rotation, wrapper re-sync, DoD gate,
-no auto-commit). Don't work from memory; open it.
+commit per `AGENTS.md` §3). Don't work from memory; open it.
 
 ## Notes
 

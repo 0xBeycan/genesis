@@ -2,6 +2,11 @@
 
 > One short line per locked decision, newest on top, linking its ADR.
 
+- Git and plan-first (v0.12.0): commit and push after verification (the
+  owner's git flow) replaces commit-on-ask; a plan and the user's go in both
+  lanes; the test gate is the affected tests, the full suite in CI and before
+  a release; the bootstrap makes the first commit →
+  [ADR-0011](../architecture/adr/0011-owner-git-flow-plan-first.md)
 - Cursor dropped (v0.11.0): Claude Code is the only pre-wired tool; Cursor
   joins the on-demand tools (supersedes the v0.5.0 line below) →
   `CHANGELOG.md` v0.11.0

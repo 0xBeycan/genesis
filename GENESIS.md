@@ -60,8 +60,9 @@
   sensibly, and log it in the **assumption ledger** (`docs/memory/context.md`
   §Open questions) as *assumed — revisit*. Assumptions never masquerade as
   the user's decisions.
-- **Commit only when asked.** The bootstrap ends with a *prepared, unexecuted*
-  first commit.
+- **Git follows the skeleton's `AGENTS.md` §3.** The bootstrap ends with the
+  project's first commit (MATERIALIZE step 8); nothing is pushed, the project
+  has no remote yet.
 - **Resuming a broken run:** if `GENESIS.md` is present but the root already
   looks half-materialized (workshop swept, skeleton moved), a previous run
   broke mid-flight — verify each MATERIALIZE step and continue from the first
@@ -295,9 +296,9 @@ In order — each step verifiable before the next:
    project keeps **no** trace of Genesis — no name, link, or version. Remove
    every hit that refers to Genesis; a hit that is the project's own word (a
    blockchain's genesis block, a UI skeleton loader) stays.
-8. **Prepare the first commit.** Stage everything again (step 7 changed
-   files); write the message in the chosen convention (e.g. `feat: bootstrap
-   <name>`); show it. **Do not commit unless asked.**
+8. **Make the first commit.** Stage everything again (step 7 changed
+   files) and commit with a message in the chosen convention (e.g. `feat:
+   bootstrap <name>`). No push: the project has no remote yet.
 9. **Hand over.** What was created · the locked decisions and where each "why"
    lives · the assumption ledger · the recommended next step · publishing:
    create an empty repo on their host, add it as `origin`, push.

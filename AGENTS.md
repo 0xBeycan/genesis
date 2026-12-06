@@ -34,7 +34,8 @@ not for you.**
   docs-only repo (`ponytail`, `clean-code`, `write-adr`, `ideate`); `ponytail`
   is always on. The rest reference product-only process files and stay
   unwired here.
-- Commit only when asked. Never commit secrets.
+- Git follows the product's rule (`templates/AGENTS.md` §3). Never commit
+  secrets.
 
 ## NEVER
 
@@ -42,4 +43,3 @@ not for you.**
   `CHANGELOG.md`) may quote it; CI encodes exactly those exemptions.
 - Change `templates/` without a `CHANGELOG.md` entry.
 - Duplicate a rule instead of pointing at it.
-- Auto-commit without being asked.

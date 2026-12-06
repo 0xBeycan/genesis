@@ -10,7 +10,9 @@ not a wish list.
 - [ ] **Lint** passes.
 - [ ] **Typecheck** passes (if the stack is typed).
 - [ ] **Tests** — a stack-appropriate runner is configured; new/changed behavior
-      started from a failing test (both lanes); the whole suite passes.
+      started from a failing test (both lanes); the tests the change affects
+      pass (through the runner's affected-test mode where the stack has one);
+      the full suite runs in CI and before a release.
 - [ ] **Format** applied.
 - [ ] **Security** — no secrets/PII committed or logged; authorization is
       deny-by-default; new deps vetted (`docs/process/security.md`).

@@ -2,6 +2,16 @@
 
 > Newest entry on top. Each entry: what changed + the **Next step**.
 
+## 2026-12-06 — Owner's git flow and plan-first (v0.12.0)
+
+- Genesis compared against the owner's working rules: commit-on-ask (eight
+  copies), the vibe lane without a plan, the spec lane planning after the
+  spec, and a whole-suite gate on every change all contradicted them. Fixed
+  with two §3 golden rules and pointers →
+  [ADR-0011](../architecture/adr/0011-owner-git-flow-plan-first.md).
+- **Next step:** the projects already started from Genesis get the same
+  check; the owner's coordination notes list them.
+
 ## 2026-12-06 — Cursor dropped (v0.11.0)
 
 - The owner no longer uses Cursor: both `.cursor/` rule files (product and

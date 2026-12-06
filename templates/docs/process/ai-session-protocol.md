@@ -42,4 +42,4 @@ point here; if the ritual changes, change it here.
    `AGENTS.md` needs no re-sync — if one has grown a rule summary, strip it
    back to a pointer.
 7. Run the Definition of Done gate for anything you're calling complete.
-8. **Do not commit** unless the user asked.
+8. **Commit** (and push) per `AGENTS.md` §3 (Git).

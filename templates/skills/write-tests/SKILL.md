@@ -23,7 +23,9 @@ loop. See `conventions.md` §Testing.
    `conventions.md` §Testing).
 4. **Watch it fail** for the right reason (red) before writing the code.
 5. **Implement** the smallest change that makes it pass (green).
-6. **Run the whole suite** — no skipped or flaky tests left behind.
+6. **Run the tests the change affects** (the runner's affected-test mode where
+   the stack has one) — no skipped or flaky tests left behind. The full suite
+   runs in CI and before a release.
 
 ## Notes
 

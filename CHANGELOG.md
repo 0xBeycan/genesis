@@ -4,6 +4,25 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.12.0 — 2026-12-06
+
+- **Commit and push after verification; plan first**
+  ([ADR-0011](docs/architecture/adr/0011-owner-git-flow-plan-first.md)):
+  `AGENTS.md` §3 gains two golden rules, their one home. **Git:** commit on
+  the checked-out branch, push after each verified commit when the branch
+  tracks a remote, never force-push, a PR or a new branch only when asked,
+  `main` until the first release and `alpha` after it, the release last.
+  **Plan first:** the steps, their checks and the files, then the user's go,
+  in both lanes. The NEVER item "Auto-commit without being asked" is gone;
+  conventions, workflow, the session protocol and `wrap-session` point at §3.
+- The vibe lane gains PLAN; the spec lane plans right after READ, before the
+  spec and the test.
+- The test gate is the tests the change affects (the runner's affected-test
+  mode where the stack has one); the full suite runs in CI and before a
+  release (Definition of Done, `write-tests`).
+- The bootstrap makes the project's first commit instead of preparing it;
+  nothing is pushed.
+
 ## v0.11.0 — 2026-12-06
 
 - **Cursor dropped** (supersedes v0.5.0): Claude Code is the only pre-wired
