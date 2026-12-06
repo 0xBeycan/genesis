@@ -4,6 +4,16 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.11.0 — 2026-12-06
+
+- **Cursor dropped** (supersedes v0.5.0): Claude Code is the only pre-wired
+  tool. `.cursor/rules/000-start-here.mdc` is gone, and so are the Cursor
+  examples in `AGENTS.md` (§7–§10), `skills/README.md`, the session
+  protocol's wrapper list, the Claude hook text, and `.gitignore`. Cursor is
+  now like any other tool: its entry file is generated on demand.
+- The `*.mdc` glob leaves `ci.yml`'s placeholder guard and `GENESIS.md`'s
+  fill and bootstrap checks; no shipped file uses that extension.
+
 ## v0.10.0 — 2026-12-04
 
 - **Zero-trace bootstrap**

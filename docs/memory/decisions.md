@@ -2,6 +2,9 @@
 
 > One short line per locked decision, newest on top, linking its ADR.
 
+- Cursor dropped (v0.11.0): Claude Code is the only pre-wired tool; Cursor
+  joins the on-demand tools (supersedes the v0.5.0 line below) →
+  `CHANGELOG.md` v0.11.0
 - Zero-trace bootstrap (v0.10.0): a materialized project names, links, or
   versions Genesis nowhere (version line dropped, supersedes single-trace);
   bootstrap-only checks live in `GENESIS.md`, `ci.yml` keeps only the

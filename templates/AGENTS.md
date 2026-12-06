@@ -1,7 +1,7 @@
 # AGENTS.md — Single Source of Truth
 
 > This is the **canonical** rules file for this repository. Every other agent
-> entry file (`CLAUDE.md`, `.cursor/rules/*`, etc.) is a thin pointer to this
+> entry file (`CLAUDE.md`, etc.) is a thin pointer to this
 > one. **If a rule changes, change it here** — others reference it, never
 > duplicate.
 
@@ -89,12 +89,11 @@ extend as the structure grows -->
 ## 7. Tool-specific entry files & commands
 
 - `CLAUDE.md` → points here (Claude Code; ships by default).
-- `.cursor/rules/000-start-here.mdc` → points here (Cursor; ships by default).
 
 <!-- GENESIS:FILL — add Codex / Copilot / Gemini entries as used -->
 
 **Slash commands** are optional, **tool-specific** wrappers (Claude Code:
-`.claude/commands/`, Cursor: its own format, etc.) that user-trigger a ritual —
+`.claude/commands/`, other tools: their own format) that user-trigger a ritual —
 e.g. `/wrap`, `/adr`, `/feature` — usually mapping to a skill in `skills/`. They
 are **not** pre-generated. The agent **asks the user**, based on the tool
 currently in use, whether to create them, and generates only what the user wants.
@@ -111,8 +110,8 @@ Project-specific skills are researched and added based on the stack/project
 type.
 
 Skills are also **wired natively per tool in use** so descriptions load lazily
-instead of depending on this section being read — pre-wired for the default
-tools (§7), added on demand for any other tool. Per-tool mechanism:
+instead of depending on this section being read — pre-wired for Claude Code
+(§7), added on demand for any other tool. Per-tool mechanism:
 `skills/README.md` §Wiring.
 
 ## 9. MCP & external tools
@@ -124,7 +123,7 @@ tools (§7), added on demand for any other tool. Per-tool mechanism:
 | `{{...}}`         |         |       |
 
 > The same MCP server serves every agent, but **each tool reads its own config
-> file** (Claude Code: root `.mcp.json` · Cursor: `.cursor/mcp.json` · others:
+> file** (Claude Code: root `.mcp.json` · others:
 > their own) — wire it per tool in use, and keep this table as the one place
 > that lists them.
 
@@ -132,7 +131,7 @@ tools (§7), added on demand for any other tool. Per-tool mechanism:
 
 <!-- GENESIS:FILL — only if multi-agent work is used. Sub-agent definition files
 are tool-specific and generated on demand like slash commands (§7), never
-pre-generated (Claude Code: `.claude/agents/` · Cursor: `.cursor/agents/`). -->
+pre-generated (Claude Code: `.claude/agents/` · others: their own). -->
 
 - **When to fan out:** broad read-only search / independent parallel subtasks.
 - **Roles:** {{e.g. planner vs builder vs reviewer — define if used}}.

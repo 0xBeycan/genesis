@@ -2,6 +2,15 @@
 
 > Newest entry on top. Each entry: what changed + the **Next step**.
 
+## 2026-12-06 — Cursor dropped (v0.11.0)
+
+- The owner no longer uses Cursor: both `.cursor/` rule files (product and
+  workshop) are deleted, and every Cursor mention outside history files is
+  removed from `templates/`, `GENESIS.md`, `README.md`, and `.gitignore`.
+  The now-dead `*.mdc` glob left the placeholder/bootstrap greps.
+- **Next step:** unchanged — validate with a real project started from a
+  fresh clone; check that the final grep comes back empty.
+
 ## 2026-12-04 — Zero-trace bootstrap (v0.10.0)
 
 - Audit of v0.9.0 against the owner's goal (no Genesis signature after

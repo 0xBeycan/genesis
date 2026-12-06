@@ -37,8 +37,8 @@ point here; if the ritual changes, change it here.
    (`[ ]` → `[~]` → `[x]`) — the roadmap rots silently if only `progress.md`
    is kept current.
 5. Append to `docs/memory/decisions.md` if a decision was locked (link the ADR).
-6. **Keep the thin wrappers pure pointers** (`CLAUDE.md`, `README.md`,
-   `.cursor/rules/*`): they carry no rule content, so a rule change in
+6. **Keep the thin wrappers pure pointers** (`CLAUDE.md`, `README.md`):
+   they carry no rule content, so a rule change in
    `AGENTS.md` needs no re-sync — if one has grown a rule summary, strip it
    back to a pointer.
 7. Run the Definition of Done gate for anything you're calling complete.

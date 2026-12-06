@@ -3,7 +3,8 @@
 > Current working state and tribal knowledge for the next agent working on
 > Genesis itself.
 
-- **Stage:** v0.10.0 — zero-trace bootstrap. The product skeleton lives in
+- **Stage:** v0.11.0 — zero-trace bootstrap; Claude Code is the only
+  pre-wired tool. The product skeleton lives in
   `templates/`; the root is Genesis's own workshop; `GENESIS.md` is the
   build-first founder-interview protocol. Version: `CHANGELOG.md`.
 - **Active constraints:** root files carry no placeholder syntax (CI-guarded);

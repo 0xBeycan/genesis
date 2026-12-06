@@ -225,8 +225,8 @@ of Done's design box has a referent.
   write them at MATERIALIZE.
 - **Process defaults** — confirm, don't interrogate: repo language (default
   English) · vibe lane while solo/pre-alpha · commit convention (default
-  Conventional Commits) · which agent tools read the repo (Claude Code +
-  Cursor ship pre-wired; entry files for others on demand) · research and add
+  Conventional Commits) · which agent tools read the repo (Claude Code
+  ships pre-wired; entry files for others on demand) · research and add
   **project-type skills** for the chosen stack into `skills/`? · optional
   per-tool slash commands (ask, never pre-generate) · MCP servers only for a
   **named need** (an external service the project must touch; symbol-level
@@ -274,7 +274,7 @@ In order — each step verifiable before the next:
    tells the next agent nothing. Git remembers if the shape changes later.
    Finish by enumerating what's left with a **plain recursive grep** (git
    may not track these files yet):
-   `grep -rnE '(^|[^$])[{][{]|GENESIS[:]FILL' --include='*.md' --include='*.mdc' --include='*.yml' --include='*.yaml' .`
+   `grep -rnE '(^|[^$])[{][{]|GENESIS[:]FILL' --include='*.md' --include='*.yml' --include='*.yaml' .`
    — fill is done only when it reports nothing outside `_template` files
    and this file.
 5. **Scaffold hello-world.** The smallest runnable entry point for the chosen
@@ -288,7 +288,7 @@ In order — each step verifiable before the next:
    wired · the **bootstrap check** (clean) — `ci.yml`'s placeholder guard
    plus the bootstrap-only markers that only this file checks (fill
    markers, unwired CI steps):
-   `! git grep -nE '(^|[^$])[{][{]|GENESIS[:]FILL|TODO[(]ci[)]' -- '*.md' '*.mdc' '*.yml' '*.yaml' ':!*_template*' ':!GENESIS.md'`.
+   `! git grep -nE '(^|[^$])[{][{]|GENESIS[:]FILL|TODO[(]ci[)]' -- '*.md' '*.yml' '*.yaml' ':!*_template*' ':!GENESIS.md'`.
    Never hand over red.
 7. **Delete `GENESIS.md`** — everything is verified green, its job is done.
    Then `git add -A` and review `git grep -niE 'genesis|skeleton'`: the

@@ -36,4 +36,4 @@ jobs:
       # matching itself. _template files are blank forms and stay exempt.
       - name: No placeholders left
         run: |
-          ! git grep -nE '(^|[^$])[{][{]' -- '*.md' '*.mdc' '*.yml' '*.yaml' ':!*_template*'
+          ! git grep -nE '(^|[^$])[{][{]' -- '*.md' '*.yml' '*.yaml' ':!*_template*'

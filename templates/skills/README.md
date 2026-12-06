@@ -6,7 +6,7 @@ body, optionally bundling scripts or reference files alongside it. The agent
 only loads a skill's `description` until it decides the skill is relevant, then
 reads the full body — *progressive disclosure*.
 
-`SKILL.md` is supported across Claude Code, Codex CLI, Cursor, Gemini CLI,
+`SKILL.md` is supported across Claude Code, Codex CLI, Gemini CLI,
 Copilot (agent mode), Cline, Roo Code, Goose, and more — so a skill written here
 is **not locked to one agent**.
 
@@ -53,8 +53,6 @@ frontmatter `description` is loaded until a skill is actually needed
   `UserPromptSubmit` hook in `.claude/settings.json` injects the always-on
   skill (`ponytail`) into every prompt. **Pre-wired** for every built-in
   skill.
-- **Cursor** — `.cursor/rules/000-start-here.mdc` (alwaysApply) names the
-  always-on skill and points here. **Pre-wired.**
 - **Other tools** — their native skill/rule location, pointing back here;
   generated on demand for tools actually in use (`AGENTS.md` §7).
 

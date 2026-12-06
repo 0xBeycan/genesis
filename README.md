@@ -68,7 +68,7 @@ nothing is summarized here, on purpose. Rules for working on Genesis itself:
 
 ### Works with
 
-Claude Code and Cursor ship pre-wired. The skeleton is tool-agnostic; the
+Claude Code ships pre-wired. The skeleton is tool-agnostic; the
 interview generates an entry file for any other agent (Codex, Copilot,
 Gemini, …) on demand.
 

@@ -20,8 +20,8 @@ target/
 *.log
 
 # --- Agent-local state (personal permissions/settings, never shared) ---
-# Covers any tool's local overrides (.claude/settings.local.json,
-# .cursor/mcp.local.json, …), not one vendor.
+# Covers any tool's local overrides (.claude/settings.local.json, …), not
+# one vendor.
 **/*.local.json
 
 # --- OS / editor ---
