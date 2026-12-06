@@ -3,9 +3,10 @@
 > Current working state and tribal knowledge for the next agent working on
 > Genesis itself.
 
-- **Stage:** v0.14.0 — zero-trace bootstrap; Claude Code is the only
+- **Stage:** v0.15.0 — zero-trace bootstrap; Claude Code is the only
   pre-wired tool; commit and push after verification, plan first; one home
-  per fact, `AGENTS.md` does not grow with the project. The product skeleton lives in
+  per fact, `AGENTS.md` does not grow with the project; the placeholder check
+  runs only at the bootstrap. The product skeleton lives in
   `templates/`; the root is Genesis's own workshop; `GENESIS.md` is the
   build-first founder-interview protocol. Version: `CHANGELOG.md`.
 - **Active constraints:** root files carry no placeholder syntax (CI-guarded);

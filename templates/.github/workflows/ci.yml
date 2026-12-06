@@ -27,13 +27,3 @@ jobs:
 
       - name: Build
         run: echo "TODO(ci) wire the build command"
-
-      # Fails while a double-brace placeholder survives in a doc/config file,
-      # e.g. a spec or ADR copied from its _template and left unfinished.
-      # Scoped to doc extensions because source code legitimately uses the
-      # syntax (Vue/Jinja/Handlebars). The prefix skips GitHub Actions
-      # expression syntax, and the bracketed spelling keeps this file from
-      # matching itself. _template files are blank forms and stay exempt.
-      - name: No placeholders left
-        run: |
-          ! git grep -nE '(^|[^$])[{][{]' -- '*.md' '*.yml' '*.yaml' ':!*_template*'

@@ -2,6 +2,9 @@
 
 > One short line per locked decision, newest on top, linking its ADR.
 
+- The placeholder check runs once, at the bootstrap (v0.15.0): the skeleton's
+  `ci.yml` ships none; `GENESIS.md` step 6 owns it →
+  [ADR-0014](../architecture/adr/0014-placeholder-check-at-bootstrap-only.md)
 - No decisions log in the skeleton (v0.14.0): the ADR file names are the
   index; rules leave the fill comments the bootstrap deletes →
   [ADR-0013](../architecture/adr/0013-no-decisions-log.md)

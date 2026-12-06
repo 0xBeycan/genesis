@@ -131,7 +131,7 @@ Write no files yet — keep notes.
     fetches; if the name itself is still open, `ideate` it),
   - **license & copyright holder** (the project's own choice, asked — never
     inherited from the skeleton; MATERIALIZE writes the `LICENSE` file, and
-    the placeholder guard cannot catch a wrong or missing one),
+    the bootstrap check cannot catch a wrong or missing one),
   - **where it runs and how it ships** (deploy target, distribution channel,
     update path),
   - **config & secrets** (where they live; never in source — provide
@@ -288,11 +288,11 @@ In order — each step verifiable before the next:
    pre-existing prototype ports in its named phase, not now).
 6. **Verify.** `git add -A` first — `git grep` sees **tracked** files only
    and is blind before the first add. Then: the test (green) · lint/build if
-   wired · the **bootstrap check** (clean) — `ci.yml`'s placeholder guard
-   plus the bootstrap-only markers that only this file checks (fill
-   markers, unwired CI steps):
+   wired · the **bootstrap check** (clean) — no skeleton placeholder, fill
+   marker or unwired CI step left:
    `! git grep -nE '(^|[^$])[{][{]|GENESIS[:]FILL|TODO[(]ci[)]' -- '*.md' '*.yml' '*.yaml' ':!*_template*' ':!GENESIS.md'`.
-   Never hand over red.
+   It runs here, once; the project ships no placeholder check, since a
+   placeholder it keeps later may be on purpose. Never hand over red.
 7. **Delete `GENESIS.md`** — everything is verified green, its job is done.
    Then `git add -A` and review `git grep -niE 'genesis|skeleton'`: the
    project keeps **no** trace of Genesis — no name, link, or version. Remove

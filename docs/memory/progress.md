@@ -2,6 +2,16 @@
 
 > Newest entry on top. Each entry: what changed + the **Next step**.
 
+## 2026-12-06 — The placeholder check at the bootstrap only (v0.15.0)
+
+- Every project kept a CI step that failed on any double-brace placeholder
+  for its whole life, though it only guards the bootstrap and a later
+  placeholder may be on purpose. Fixed →
+  [ADR-0014](../architecture/adr/0014-placeholder-check-at-bootstrap-only.md).
+- **Next step:** unchanged — the projects already started from Genesis get
+  the v0.12.0–v0.15.0 checks (v0.15.0: drop the "No placeholders left" step
+  and its `automation.md` paragraph).
+
 ## 2026-12-06 — No decisions log (v0.14.0)
 
 - The skeleton's decisions log wrote every decision twice, and three

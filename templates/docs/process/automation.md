@@ -8,10 +8,7 @@ depend on anyone remembering.
 
 `.github/workflows/ci.yml` defines the quality gate (install · lint · typecheck ·
 test · build) and runs on `push` / `pull_request`; its commands mirror
-`AGENTS.md` §6. The **"No placeholders left"** step fails while a double-brace
-placeholder survives in a doc or config file — e.g. a spec or ADR copied from
-its `_template` and left unfinished. Replace with your platform's CI if not
-GitHub.
+`AGENTS.md` §6. Replace with your platform's CI if not GitHub.
 
 ## Local / pre-commit (optional)
 

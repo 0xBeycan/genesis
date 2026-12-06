@@ -4,6 +4,15 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.15.0 — 2026-12-06
+
+- **The placeholder check runs once, at the bootstrap**
+  ([ADR-0014](docs/architecture/adr/0014-placeholder-check-at-bootstrap-only.md)):
+  the "No placeholders left" step leaves the skeleton's `ci.yml` and its
+  paragraph leaves `automation.md`. `GENESIS.md` step 6 owns the check before
+  the first commit; a project ships none, since a placeholder it keeps later
+  may be on purpose.
+
 ## v0.14.0 — 2026-12-06
 
 - **No decisions log** ([ADR-0013](docs/architecture/adr/0013-no-decisions-log.md)):
