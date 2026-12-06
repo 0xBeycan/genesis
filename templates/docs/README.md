@@ -22,5 +22,5 @@ Who writes what:
 | `process/automation.md`  | CI + hooks that enforce the gate.                |
 | `process/ai-session-protocol.md` | Start/end-of-session ritual.             |
 | `features/_template.md`  | Spec-before-code template.                       |
-| `memory/`                | Living state: progress · context · decisions.    |
+| `memory/`                | Living state: progress · context.                |
 | `../skills/`             | Portable, tool-agnostic `SKILL.md` capabilities. |

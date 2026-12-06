@@ -9,8 +9,8 @@ description: Record an architecture or tech decision as a numbered ADR. Use when
 
 The moment a decision rejects a live alternative, or locks something a future
 session would be tempted to undo — in either lane. In the vibe lane this may
-happen *after* the code; write it retroactively. Routine, single-option
-decisions need only a `docs/memory/decisions.md` line, not an ADR.
+happen *after* the code; write it retroactively. A routine, single-option
+decision needs no ADR: it is written where it applies.
 
 ## Steps
 
@@ -19,7 +19,6 @@ decisions need only a `docs/memory/decisions.md` line, not an ADR.
 2. Fill `Status` (usually `Accepted`), `Context`, `Decision`, `Consequences`.
 3. If this supersedes an earlier ADR, set the old one's status to
    `Superseded by ADR-NNNN` — never edit an accepted ADR's decision silently.
-4. Add a one-line entry to `docs/memory/decisions.md` linking the new ADR.
 
 ## Notes
 

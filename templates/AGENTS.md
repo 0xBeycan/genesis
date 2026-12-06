@@ -1,9 +1,4 @@
-# AGENTS.md — Single Source of Truth
-
-> This is the **canonical** rules file for this repository. Every other agent
-> entry file (`CLAUDE.md`, etc.) is a thin pointer to this
-> one. **If a rule changes, change it here** — others reference it, never
-> duplicate.
+# AGENTS.md
 
 ## 0. Language policy (mandatory)
 
@@ -24,11 +19,10 @@ Conversation with the user may be in any language.
 3. `docs/memory/progress.md` — done / in progress / next
 
 Everything else is read when a task needs it, starting from the map in
-`docs/README.md`; `docs/memory/decisions.md` and the ADRs when a task touches
-a past decision.
+`docs/README.md`; the ADRs when a task touches a past decision.
 
 **At the end of every session**, update `docs/memory/progress.md` (and
-`context.md` / `decisions.md` / `docs/product/roadmap.md` when relevant).
+`context.md` / `docs/product/roadmap.md` when relevant).
 Full ritual in `docs/process/ai-session-protocol.md`.
 
 ## 3. Golden rules
@@ -54,8 +48,7 @@ Full ritual in `docs/process/ai-session-protocol.md`.
 - **Spec in the spec lane:** spec-lane work starts from `docs/features/<name>.md`;
   vibe-lane work records intent and outcome in `docs/memory/progress.md`.
 - **ADR when an alternative was rejected** (or the decision will tempt a future
-  undo): `docs/architecture/adr/`. Every locked decision still gets one line in
-  `docs/memory/decisions.md`.
+  undo): `docs/architecture/adr/`; the descriptive file names are the index.
 - **Vendor isolation:** each external vendor's SDK is imported in exactly one
   module. Interface/adapter + contract test arrive with the second
   implementation, not before.
@@ -89,14 +82,17 @@ Detailed companion: docs/architecture/stack.md -->
 
 ## 5. Repo map
 
-<!-- GENESIS:FILL — written at bootstrap from the hello-world scaffold: the
-top-level folders only, one line each. What a folder holds lives in its own
-doc; this map changes only when a top-level folder is added or removed. -->
+Top-level folders only, one line each; what a folder holds lives in its own
+doc. This map changes only when a top-level folder is added or removed.
+
+<!-- GENESIS:FILL — written at bootstrap from the hello-world scaffold. -->
 
 ## 6. Commands
 
-<!-- GENESIS:FILL — filled at bootstrap (hello-world scaffold). These mirror
-.github/workflows/ci.yml — when a command changes, change both together. -->
+These mirror `.github/workflows/ci.yml`; when a command changes, change both
+together.
+
+<!-- GENESIS:FILL — filled at bootstrap (hello-world scaffold). -->
 
 | Command     | What it does |
 | ----------- | ------------ |
@@ -108,7 +104,8 @@ doc; this map changes only when a top-level folder is added or removed. -->
 
 ## 7. Tool-specific entry files & commands
 
-- `CLAUDE.md` → points here (Claude Code; ships by default).
+- `CLAUDE.md` → points here (Claude Code; ships by default). Any other tool
+  gets its entry file once it is in use.
 
 <!-- GENESIS:FILL — add Codex / Copilot / Gemini entries as used -->
 

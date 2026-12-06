@@ -2,6 +2,9 @@
 
 > One short line per locked decision, newest on top, linking its ADR.
 
+- No decisions log in the skeleton (v0.14.0): the ADR file names are the
+  index; rules leave the fill comments the bootstrap deletes →
+  [ADR-0013](../architecture/adr/0013-no-decisions-log.md)
 - One home per fact (v0.13.0): `AGENTS.md` holds only what does not grow
   with the project; repo map top-level only; §11 gotchas removed; a session
   reads `AGENTS.md`, `context.md`, `progress.md` up front, the rest on demand;

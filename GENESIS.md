@@ -43,7 +43,7 @@
   narrowing question. A bloated MVP gets "that's three products — which single
   flow proves the idea?". A risky or outdated pick gets evidence-based
   push-back (search first). If the user overrules you, do it their way and
-  record your objection in `docs/memory/decisions.md`. Challenge is counsel on
+  keep your objection for the ADR written at MATERIALIZE. Challenge is counsel on
   the way to building, never a filter in front of it — the only gate in this
   protocol is the founder's yes at CONFIRM.
 - **Adapt to the person.** Learn early (DREAM) whether they will code or
@@ -207,9 +207,10 @@ of Done's design box has a referent.
   (spec lane + PR review at alpha/beta). An existing prototype outside this
   repo becomes its own named port phase — record its location and quirks in
   that phase's entry.
-- **Decisions:** one `docs/memory/decisions.md` line per locked decision; an
-  ADR only where a live alternative was rejected. The interview's objections
-  and overrules land here too.
+- **Decisions:** an ADR only where a live alternative was rejected; the
+  interview's objections and overrules are ADRs too. Every other decision is
+  written where it applies (`stack.md`, `conventions.md`, the vision, the
+  roadmap).
 - **Feature specs are not pre-written.** The roadmap names features; a spec is
   written when its work starts, per lane (`workflow.md`). Interview knowledge
   belongs in `vision.md` / `stack.md` / `overview.md` — don't launder guesses
@@ -271,7 +272,7 @@ In order — each step verifiable before the next:
    belongs in it; this file does not repeat them. Write `LICENSE` with the
    license and owner chosen in SHAPE & STACK (the skeleton ships none). Write
    the design output (§4) and, for non-visual shapes, the Interface UX
-   section. **Prune what doesn't apply** — delete sections and files rather
+   section; write the interview's ADRs (§5). **Prune what doesn't apply** — delete sections and files rather
    than leaving empty shells; an empty section costs tokens every session and
    tells the next agent nothing. Git remembers if the shape changes later.
    Finish by enumerating what's left with a **plain recursive grep** (git

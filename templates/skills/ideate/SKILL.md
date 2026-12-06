@@ -28,8 +28,8 @@ decisions already constrained to one viable shape, reversible trivia.
 3. **Score against the constraints and goals** — one line per option, honest
    costs included.
 4. **Converge to ONE.** Say why it wins, in a sentence.
-5. **Record the rejects:** a `docs/memory/decisions.md` line; an ADR when the
-   fork was real (`write-adr`). Rejected alternatives are the highest-signal
+5. **Record the rejects:** an ADR when the fork was real (`write-adr`); a
+   debugging dead-end in the `progress.md` entry. Rejected alternatives are the highest-signal
    part of the record.
 
 ## Notes

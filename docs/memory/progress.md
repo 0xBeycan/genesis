@@ -2,6 +2,17 @@
 
 > Newest entry on top. Each entry: what changed + the **Next step**.
 
+## 2026-12-06 — No decisions log (v0.14.0)
+
+- The skeleton's decisions log wrote every decision twice, and three
+  `AGENTS.md` rules lived only in fill comments the bootstrap deletes. Fixed →
+  [ADR-0013](../architecture/adr/0013-no-decisions-log.md).
+- Left for a later version: the rules the skeleton still restates in several
+  files (the NEVER list, test-first, vendor isolation, the stack table in
+  `AGENTS.md` §4 and `stack.md`, the session protocol).
+- **Next step:** unchanged — the projects already started from Genesis get
+  the v0.12.0–v0.14.0 checks.
+
 ## 2026-12-06 — One home per fact (v0.13.0)
 
 - The skeleton made its always-read files grow with the project (repo map,

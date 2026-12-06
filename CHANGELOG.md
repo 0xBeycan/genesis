@@ -4,6 +4,22 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.14.0 — 2026-12-06
+
+- **No decisions log** ([ADR-0013](docs/architecture/adr/0013-no-decisions-log.md)):
+  `docs/memory/decisions.md` is removed from the skeleton. An ADR records a
+  decision with a rejected alternative and the ADR file names are the index;
+  every other decision is written where it applies. `AGENTS.md`, the session
+  protocol, the docs map, `write-adr`, `ideate`, `skills/README.md` and
+  `GENESIS.md` stop pointing at it; the interview's objections and overrules
+  become ADRs at MATERIALIZE.
+- Three `AGENTS.md` rules leave the fill comments the bootstrap deletes and
+  become section text: the repo map lists top-level folders only (§5), the
+  commands mirror `ci.yml` (§6), another tool gets its entry file once in use
+  (§7).
+- `AGENTS.md` is titled `AGENTS.md`; the "Single Source of Truth" note is gone
+  (§3, One home per fact, holds it).
+
 ## v0.13.0 — 2026-12-06
 
 - **One home per fact; `AGENTS.md` does not grow with the project**

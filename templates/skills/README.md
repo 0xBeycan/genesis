@@ -65,7 +65,7 @@ skills that fit this project** — from public skill registries or the web — a
 new folders here (e.g. a framework's conventions, a testing approach, an API
 client pattern). Keep each skill small, single-purpose, and in the repo language.
 
-> Adding a non-trivial skill is a decision: note it in `docs/memory/decisions.md`
-> (and an ADR if it changes how the project is built). A skill earns its slot
+> Adding a non-trivial skill is a decision: an ADR if it rejects an alternative
+> or changes how the project is built. A skill earns its slot
 > only when its absence produces a **named, recurring failure** — descriptions
 > load every session, so the list is not free.

@@ -12,15 +12,14 @@ point here; if the ritual changes, change it here.
 4. Restate the immediate goal before touching anything.
 
 Nothing else is read up front: the task's own branch of `docs/` (map:
-`docs/README.md`) when it needs it, and `docs/memory/decisions.md` with the
-ADRs when it touches a past decision.
+`docs/README.md`) when it needs it, and the ADRs when it touches a past
+decision.
 
 ## During the session
 
 - Follow your lane's loop (`workflow.md`) — in every lane the failing test
   precedes the code.
-- Open an ADR the moment a decision rejects a live alternative (`AGENTS.md` §3);
-  give every locked decision a `decisions.md` line.
+- Open an ADR the moment a decision rejects a live alternative (`AGENTS.md` §3).
 - Keep changes inside module boundaries; don't break contracts.
 - **Keep `AGENTS.md` stable.** It is read (and prompt-cached) at the start of
   every session — churn there breaks the cache and re-bills the whole file.
@@ -39,10 +38,9 @@ ADRs when it touches a past decision.
 4. Update `docs/product/roadmap.md` if any item's status changed
    (`[ ]` → `[~]` → `[x]`) — the roadmap rots silently if only `progress.md`
    is kept current.
-5. Append to `docs/memory/decisions.md` if a decision was locked (link the ADR).
-6. **Keep the thin wrappers pure pointers** (`CLAUDE.md`, `README.md`):
+5. **Keep the thin wrappers pure pointers** (`CLAUDE.md`, `README.md`):
    they carry no rule content, so a rule change in
    `AGENTS.md` needs no re-sync — if one has grown a rule summary, strip it
    back to a pointer.
-7. Run the Definition of Done gate for anything you're calling complete.
-8. **Commit** (and push) per `AGENTS.md` §3 (Git).
+6. Run the Definition of Done gate for anything you're calling complete.
+7. **Commit** (and push) per `AGENTS.md` §3 (Git).
