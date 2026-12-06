@@ -61,6 +61,13 @@ The largest groups:
   [ADR-0008](0008-genesis-founder-interview.md) (the founding-CTO framing and
   unbounded push-back) and [ADR-0015](0015-ci-asked-not-assumed.md) (the
   maturity gate adding CI).
+- v0.17.0 follow-up: the default lane after the first release is the user's
+  call too, like CI and PR review. The rules the first pass wrote into
+  several files (a step outside the plan, decisions, root cause, code kept in
+  a comment) each get one home in `templates/AGENTS.md` §3, and every other
+  file points there ([ADR-0012](0012-one-home-per-fact.md)). The dependency
+  audit gets an `AGENTS.md` §6 row and a CI step, so it runs with the full
+  suite.
 - Rejected: keeping Genesis's own looser rules (ship first and ask after, a
   ritual every session, automatic maturity gates) beside the owner's. Every
   session of every project had to settle the conflict by hand, and an agent

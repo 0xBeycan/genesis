@@ -41,24 +41,19 @@ take the higher one. Of the ways that do the job, the right one is the
 simplest, fastest, least bug-prone — and you only know which once you know
 what the change has to touch.
 
-**Bug fix = root cause, not symptom.** A report, a review finding or a failing
-test names a symptom. Before you edit, find the cause, the design that let it
-happen, and every other place the same cause shows — every caller of the
-function you're about to touch is where that search starts, not where it ends.
-Map every case the code has to handle (for behavior users rely on, every input
-shape against the accepted version's results), then fix them in one pass, at
-the cause. The lazy fix IS the root-cause fix: one fix in the shared function
-is a smaller diff than a guard in every caller, and patching only the path the
-ticket names leaves every sibling caller still broken. When the design itself
-is the cause, rebuilding it is the fix; a fix that brings a new finding is the
-sign.
+**Bug fix = root cause, not symptom** (`AGENTS.md` §3, Root cause). Every
+caller of the function you're about to touch is where the search for the
+cause starts, not where it ends. The lazy fix IS the root-cause fix: one fix
+in the shared function is a smaller diff than a guard in every caller, and
+patching only the path the ticket names leaves every sibling caller still
+broken.
 
 ## Rules
 
 - No unrequested abstractions: no interface with one implementation, no factory for one product, no config for a value that never changes. (Vendor isolation agrees: a vendor SDK lives in one module, and the adapter arrives with the second implementation — see `AGENTS.md` §3.)
 - No boilerplate, no scaffolding "for later" — later can scaffold for itself.
 - Deletion over addition. Boring over clever; clever is what someone decodes at 3am.
-- Fewest files possible. Shortest working diff wins — once you understand the problem and the design is sound. The smallest change in the wrong place isn't lazy, it's a second bug; when the design is the cause, rebuilding it is the fix.
+- Fewest files possible. Shortest working diff wins — once you understand the problem and the design is sound. The smallest change in the wrong place isn't lazy, it's a second bug.
 - Complex request? The plan proposes the lazy version and names what it leaves out: "Plan: X via Y; full X skipped, Y covers it. Need full X? Say so." Then wait for the go. A point that is open or unclear is asked and settled before the plan, never defaulted.
 - Two stdlib options, same size? Take the one that's correct on edge cases. Lazy means writing less code, not picking the flimsier algorithm.
 - Mark deliberate simplifications that cut a real corner with a known ceiling (global lock, O(n²) scan, naive heuristic) with a `ponytail:` comment naming the ceiling and upgrade path (`# ponytail: global lock, per-account locks if throughput matters`).
@@ -69,8 +64,8 @@ The plan comes first and waits for the user's go (`AGENTS.md` §3); a question
 gets an answer, not code. After the build: the change, then at most three
 short lines: what was skipped and when to add it, and what was verified and
 how (or "written, not run"). A red check is reported red with its output,
-outside the three lines; when the user has said to work autonomously, a step
-taken outside the plan is reported with its reason. No essays, no feature
+outside the three lines, and so is a step taken outside the plan
+(`AGENTS.md` §3, Plan first). No essays, no feature
 tours, no design notes — every paragraph defending a simplification is
 complexity smuggled back in as prose. Explanation the user explicitly asked
 for (a report, a walkthrough, per-phase notes) is not debt; give it in full.
@@ -120,8 +115,8 @@ farms for trivia — but never to whether the test exists.
 
 ## Notes (local adaptations)
 
-- Ponytail governs **what you build**, not how you talk — chat output follows
-  the repo's normal prose rules.
+- Ponytail governs **what you build**, not how you talk — beyond the report
+  after a build (Output), chat follows the user's own instructions.
 - Upstream ships per-tool plugins and hooks; here the distilled ruleset is the
   portable source of truth (see `skills/README.md`), so every agent reading
   `AGENTS.md` inherits it. Per-tool slash-command wrappers (e.g. `/ponytail`)
@@ -130,7 +125,7 @@ farms for trivia — but never to whether the test exists.
   the upgrade path) — consistent with the comment rule, in English.
 - Upstream ships the lazy version first and asks after; here ponytail runs
   inside **Plan first** (`AGENTS.md` §3): the lazy version is proposed in the
-  plan and built after the user's go, a bug fix maps its root cause first, and
-  the output says what was verified.
+  plan and built after the user's go, a bug fix follows §3 Root cause, and the
+  output says what was verified.
 
 The least code that does the job, verified, is the right path.

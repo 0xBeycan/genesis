@@ -26,14 +26,11 @@ decisions already constrained to one viable shape, reversible trivia.
    variants of one; include one deliberate wildcard from outside the obvious
    pattern. Search the web if the space is unfamiliar.
 3. **Score against the constraints and goals** — one line per option, honest
-   costs included; a technical claim names its evidence (the official source,
-   or results several independent sources confirm).
-4. **Converge to ONE recommendation.** Say why it wins, in a sentence. A
-   technical choice the evidence settles is made here and goes into the plan
-   with its source. A goal, scope, product angle, name or design direction —
-   and a technical choice the evidence does not settle — goes to the user as
-   the recommendation (or as a test proposal when a test can settle it); the
-   user picks.
+   costs included; a technical claim names its evidence (`AGENTS.md` §3,
+   Decisions).
+4. **Converge to ONE recommendation.** Say why it wins, in a sentence. Who
+   picks follows `AGENTS.md` §3 (Decisions); a product angle, a name or a
+   design direction is the user's pick, like a goal or the scope.
 5. **Record the rejects** once the choice is made (in the approved plan, or by
    the user's answer): an ADR when the fork was real (`write-adr`); a
    debugging dead-end in the `progress.md` entry. Rejected alternatives are

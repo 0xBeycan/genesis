@@ -55,11 +55,9 @@ is not.
   no gut feeling for regressions; the failing test is its feedback loop. A
   refactor or a rebuild that keeps the job the same starts with the existing
   tests passing and ends with them still passing.
-- **Behavior-changing code ships with a test.** Bug fix → first its root
-  cause and every place the same cause shows (for a behavior users rely on,
-  every input shape against the accepted version's results); a test that
-  fails before the fix for each, then one fix for all. New behavior → a test
-  that pins it.
+- **Behavior-changing code ships with a test.** Bug fix → a test that fails
+  before the fix for every case its cause reaches (`AGENTS.md` §3, Root
+  cause), then one fix for all. New behavior → a test that pins it.
 - **Levels** _(use what applies to the stack)_:
   - **Unit** — pure logic / single module, no I/O. The bulk of the suite.
   - **Integration** — module-to-module and real adapters (db, queue, HTTP).
@@ -77,5 +75,4 @@ is not.
 ## Commits & branches
 
 - Convention: {{COMMIT_CONVENTION}} _(default: Conventional Commits)_.
-- Branch naming: {{branch convention}}.
 - Commit, push, branch and PR flow: `AGENTS.md` §3 (Git).

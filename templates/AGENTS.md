@@ -61,6 +61,11 @@ or discussed changes no file.
   and fix the docs after.
 - **Spec in the spec lane:** spec-lane work starts from `docs/features/<name>.md`;
   vibe-lane work records intent and outcome in `docs/memory/progress.md`.
+- **Decisions:** a technical choice the evidence settles (the official docs or
+  code, or several independent sources that agree) is made in the plan, with
+  its source. A goal, scope, priority or spending choice, and a technical
+  choice the evidence leaves open, goes to the user as a recommendation — or
+  as a test proposal when a test can settle it — and the user picks.
 - **ADR when an alternative was rejected** (or the decision will tempt a future
   undo): `docs/architecture/adr/`; the descriptive file names are the index.
 - **Vendor isolation:** each external vendor's SDK is imported in exactly one
@@ -71,6 +76,13 @@ or discussed changes no file.
 - **Test-first, both lanes:** the stack-appropriate test runner is configured
   from day one and stays green. Behavior-changing code starts from a failing
   test — in every lane. Details: `docs/process/conventions.md` §Testing.
+- **Root cause, both lanes:** a bug, a review finding or a failing test is a
+  symptom. Before the fix, find its cause, the design that let it happen and
+  every other place the same cause shows; map every case the code has to
+  handle (for behavior users rely on, every input shape against the accepted
+  version's results), then fix them all in one pass, at the cause. When the
+  design is the cause, rebuild it instead of patching around it; a fix that
+  brings a new finding is the sign.
 - **Definition of Done is a gate:** `docs/process/definition-of-done.md`.
 - **Two lanes, shared invariants:** work runs in a **vibe** or a **spec** lane
   (`docs/process/workflow.md`). Every golden rule and NEVER item here holds in
@@ -107,11 +119,12 @@ doc. This map changes only when a top-level folder is added or removed.
 ## 6. Commands
 
 When the project has CI, `.github/workflows/ci.yml` runs the lint, typecheck,
-full-suite test and build commands below; when a command changes, change both
-together.
+full-suite test, audit and build commands below; when a command changes,
+change both together.
 
-<!-- GENESIS:FILL — filled at bootstrap (hello-world scaffold); drop the
-typecheck row if the stack is untyped. -->
+<!-- GENESIS:FILL — filled at bootstrap (hello-world scaffold); the audit row
+gets the ecosystem's current dependency-audit command; drop the typecheck row
+if the stack is untyped, the audit row if there are no dependencies. -->
 
 | Command     | What it does |
 | ----------- | ------------ |
@@ -120,7 +133,8 @@ typecheck row if the stack is untyped. -->
 | `{{...}}`   | lint         |
 | `{{...}}`   | typecheck    |
 | `{{...}}`   | test — affected (per change; the runner's affected-test mode) |
-| `{{...}}`   | test — full suite (in CI, when `alpha` goes into `main`, before a release) |
+| `{{...}}`   | test — full suite (not per change; when: `docs/process/definition-of-done.md`, Tests) |
+| `{{...}}`   | audit — dependency vulnerabilities (not per change; when: `docs/process/security.md`) |
 | `{{...}}`   | build        |
 
 ## 7. Tool-specific entry files & commands

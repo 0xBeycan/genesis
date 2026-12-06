@@ -258,8 +258,7 @@ of Done's design box has a referent.
 - **Process defaults** — confirm, don't interrogate: vibe lane until the
   first release · commit convention (default
   Conventional Commits) · which agent tools read the repo (Claude Code
-  ships pre-wired; entry files for others on demand) · research and add
-  **project-type skills** for the chosen stack into `skills/`? · optional
+  ships pre-wired; entry files for others on demand) · optional
   per-tool slash commands (ask, never pre-generate) · MCP servers only for a
   **named need** (an external service the project must touch; symbol-level
   navigation once the codebase outgrows grep) — research current options at
@@ -320,7 +319,8 @@ In order — each step verifiable before the next:
    typechecker on a typed stack) with **one passing smoke test** · the real
    commands in `AGENTS.md` §6, one row each: install, run, lint, typecheck,
    the affected tests (every change), the full suite (before a release),
-   build — rows that don't apply are deleted · CI as chosen in SHAPE &
+   the dependency audit (the ecosystem's current one), build — rows that
+   don't apply are deleted · CI as chosen in SHAPE &
    STACK: the chosen trigger and the real commands in
    `.github/workflows/ci.yml` (delete steps that don't apply), or, with no
    CI for now, `.github/workflows/` deleted · then write `AGENTS.md`'s repo map:

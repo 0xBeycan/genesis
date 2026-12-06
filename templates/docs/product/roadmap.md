@@ -23,13 +23,13 @@ phase's entry. -->
 
 - [ ] The user decides whether the default lane changes, whether changes are
       reviewed through PRs, and whether CI runs and on which trigger
-      (`docs/process/automation.md`). Nothing switches on its own; a PR is
+      (`docs/process/workflow.md`, `docs/process/automation.md`). Nothing
+      switches on its own; a PR is
       opened only when the user asks.
 
 ---
 
 > **Continuous (every phase):** pick a lane (`docs/process/workflow.md`) · obey
 > the shared invariants · record decisions (ADR when an alternative was
-> rejected) · DoD gate · update the memory bank as the plan's last step in
-> every session that changed something; a session that only answered
-> questions writes nothing.
+> rejected) · DoD gate · update the memory bank as the last step of each
+> agreed plan (`docs/process/ai-session-protocol.md`, End of session).

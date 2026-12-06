@@ -9,8 +9,14 @@
   the full suite after every change, automatic maturity gates, the CTO
   interview). Fixed →
   [ADR-0016](../architecture/adr/0016-working-rules-follow-the-owner.md).
+- Follow-up from the v0.17.0 review: the rules the first pass copied into
+  several files get one home in `templates/AGENTS.md` §3 (Root cause and
+  Decisions are new), the first-release lane is the user's call, the audit
+  is wired to §6 and CI, `wrap-session` is tied to the plan
+  (`CHANGELOG.md`, v0.17.0 — follow-up).
 - **Next step:** the projects already started from Genesis get the
-  v0.12.0–v0.17.0 checks (v0.17.0: the same rewrites in their own copies).
+  v0.12.0–v0.17.0 checks (v0.17.0 and its follow-up: the same rewrites in
+  their own copies).
 
 ## 2026-12-06 — CI asked, not assumed (v0.16.0)
 

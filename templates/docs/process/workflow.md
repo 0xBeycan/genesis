@@ -23,7 +23,7 @@ changes the repo.
 Use it when: prototyping, solo work, small/reversible changes, the project is
 pre-alpha and there is no one to review a PR anyway.
 
-### 🏛️ Spec lane (ceremony) — load-bearing / team / post-alpha
+### 🏛️ Spec lane (ceremony) — load-bearing / team
 
 ```
 READ → PLAN → SPEC → TEST → BUILD → VERIFY → RECORD → COMMIT
@@ -40,10 +40,11 @@ READ → PLAN → SPEC → TEST → BUILD → VERIFY → RECORD → COMMIT
 7. **RECORD** — update the memory bank.
 8. **COMMIT** — per `AGENTS.md` §3 (Git); convention per `conventions.md` §Commits & branches.
 
-> Full **Spec-Driven Development** (spec first) becomes the default for
-> load-bearing work **after the first release**, when work moves to `alpha`
-> (`AGENTS.md` §3). A PR is opened only when the user asks for one, never as a
-> default step. Before the first release, the vibe lane is the default.
+> Before the first release, the vibe lane is the default. When the user calls
+> a version the first release (work moves to `alpha`, `AGENTS.md` §3), the
+> user decides whether full **Spec-Driven Development** (spec first) becomes
+> the default for load-bearing work; nothing switches on its own. A PR is
+> opened only when the user asks for one, never as a default step.
 
 ## Invariants — true in BOTH lanes (never skipped)
 
@@ -58,10 +59,9 @@ makes switching safe.
   architecture/tech decision, a new dependency, a public API/contract, a
   security-sensitive change, or "others will now build on this." Escalating
   adds steps (spec, ADR) to the agreed plan, so it is a step outside it
-  (`AGENTS.md` §3): name the trigger and the added steps, and go on after the
-  user's go; the spec/ADR may then be written *retroactively* — the memory
-  bank already has the trail. A decision the evidence does not settle goes to
-  the user before its ADR is written.
+  (`AGENTS.md` §3, Plan first), named with its trigger and the steps it adds;
+  the spec/ADR may then be written *retroactively* — the memory bank already
+  has the trail.
 - **Spec → Vibe (relax)** for throwaway spikes, on the same terms.
 - Switching never corrupts state because both lanes write to the **same memory
   bank** and obey the **same invariants**.

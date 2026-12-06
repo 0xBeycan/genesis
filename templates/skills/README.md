@@ -22,9 +22,9 @@ skills/
 
 These apply to any project:
 
-- **`wrap-session`** — the end-of-session ritual for a session that changed the
-  repo: update the memory bank, run the Definition of Done. The rot-guard for
-  the vibe lane.
+- **`wrap-session`** — the end-of-session ritual, the last step of an agreed
+  plan that changed the repo (or run when the user asks): update the memory
+  bank, run the Definition of Done. The rot-guard for the vibe lane.
 - **`write-adr`** — scaffold a numbered ADR from the template.
 - **`review-own-diff`** — self-review a change against the Definition of Done
   before declaring it done.
@@ -60,7 +60,7 @@ frontmatter `description` is loaded until a skill is actually needed
 
 Re-run/update the wiring whenever a skill is added or removed.
 
-## Project-specific (added for the chosen stack)
+## Project-specific (added when a failure shows the need)
 
 When a named, recurring failure shows the project needs a skill (a
 framework's conventions, a testing approach, an API client pattern), the agent
@@ -69,7 +69,7 @@ the plan with the failure it fixes and its source; it is added as a new folder
 here after the user's go. Keep each skill small, single-purpose, and in
 English.
 
-> Adding a non-trivial skill is a decision: an ADR if it rejects an alternative
-> or changes how the project is built. A skill earns its slot
+> Adding a non-trivial skill is a decision: an ADR when it rejects an
+> alternative (`AGENTS.md` §3). A skill earns its slot
 > only when its absence produces a **named, recurring failure** — descriptions
 > load every session, so the list is not free.

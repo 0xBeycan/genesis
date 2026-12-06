@@ -31,10 +31,11 @@ from day one. The detailed companion to the
 - **Commit the lockfile** so builds are reproducible.
 - **Pin / constrain versions;** review what a new dependency pulls in before
   adding it. Prefer fewer, well-maintained deps.
-- **Vulnerability audit** ({{scanner / audit command — the ecosystem's
-  current one}}) runs when a dependency is added or changed and with the full
-  suite (`definition-of-done.md`, Tests); it is not part of the per-change
-  gate. Update bots that open pull requests are added only when the user asks.
+- **Vulnerability audit** (the audit command in `AGENTS.md` §6) runs when a
+  dependency is added or changed, and wherever the full suite runs
+  (`definition-of-done.md`, Tests; the audit step in `.github/workflows/ci.yml`
+  when the project has CI); it is not part of the per-change gate. Update
+  bots that open pull requests are added only when the user asks.
 - **License check** — confirm new deps' licenses are compatible with the project.
 
 ## Reporting a vulnerability

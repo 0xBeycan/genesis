@@ -1,7 +1,7 @@
-# CI — lint, typecheck, the full test suite and the build, on the trigger
-# below. The per-change gate (lint, typecheck, affected tests) runs locally;
-# CI adds the full suite. Commands mirror AGENTS.md §6
-# (docs/process/automation.md).
+# CI — lint, typecheck, the full test suite, the dependency audit and the
+# build, on the trigger below. The per-change gate (lint, typecheck, affected
+# tests) runs locally; CI adds the full suite and the audit. Commands mirror
+# AGENTS.md §6 (docs/process/automation.md).
 
 name: ci
 
@@ -27,6 +27,9 @@ jobs:
 
       - name: Test (full suite)
         run: echo "TODO(ci) wire the full-suite test command"
+
+      - name: Audit (dependency vulnerabilities)
+        run: echo "TODO(ci) wire the audit command" # drop if no dependencies
 
       - name: Build
         run: echo "TODO(ci) wire the build command"

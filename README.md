@@ -7,15 +7,15 @@ Genesis is two things:
 
 1. **A product** — the governance skeleton in [`templates/`](./templates/):
    a canonical `AGENTS.md`, thin per-tool wrappers, a docs tree with a memory
-   bank, portable skills, and a templated quality-gate CI. Everything a
-   project starts with, shipped as templates.
+   bank, portable skills, and an optional quality-gate CI template.
+   Everything a project starts with, shipped as templates.
 2. **A protocol** — [`GENESIS.md`](./GENESIS.md): point a coding agent at it
    in your clone. It interviews you like a founding engineer — understands the
    idea, sharpens the scope with you, makes the stack choices the evidence
    settles and recommends the rest (checking current sources when freshness
    matters), covers the design process — then moves the skeleton to the repo
-   root, scaffolds a running hello-world with a passing test and real CI, and
-   makes the first commit.
+   root, scaffolds a running hello-world with a passing test (and CI, if you
+   choose it), and makes the first commit.
 
 Everything outside `templates/` is the **workshop**: how Genesis itself is
 developed.

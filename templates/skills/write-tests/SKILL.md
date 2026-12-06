@@ -16,18 +16,16 @@ loop. See `conventions.md` §Testing.
 ## Steps
 
 1. **Find the behavior.** What observable outcome or contract should hold? For a
-   bug, reproduce it as a failing assertion first, then map every case the
-   same cause reaches (for behavior users rely on, every input shape against
-   the accepted version's results) and pin those too.
+   bug, reproduce it as a failing assertion first, then pin every other case
+   its cause reaches (`AGENTS.md` §3, Root cause).
 2. **Pick the level** — unit / integration / e2e-contract, per the level guide
    in `conventions.md` §Testing.
 3. **Write the test against behavior, not implementation** — assert outcomes
    and contracts, not internals (adapter → contract test; rules in
    `conventions.md` §Testing).
 4. **Watch it fail** for the right reason (red) before writing the code.
-5. **Implement** the change that fixes the cause for every pinned case in one
-   pass (green) — the smallest such change, not the smallest one that turns
-   only the reported case green.
+5. **Implement** the smallest change, at the cause, that turns every pinned
+   case green.
 6. **Run the tests the change affects** (the runner's affected-test mode where
    the stack has one) — no skipped or flaky tests left behind. The full suite
    runs where `definition-of-done.md` (Tests) says.

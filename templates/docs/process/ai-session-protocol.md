@@ -18,14 +18,11 @@ decision.
 
 ## During the session
 
-- Follow your lane's loop (`workflow.md`): behavior-changing code starts from
-  a failing test in every lane; a refactor or a rebuild keeps the existing
-  tests passing before and after.
-- A decision that rejects a live alternative gets an ADR (`AGENTS.md` §3),
-  named in the plan: a choice the evidence settles cites its source there;
-  one it does not settle goes to the user as a recommendation (or a test
-  proposal), and the ADR records the user's decision. A decision that comes
-  up mid-work is a step outside the plan: raise it before acting on it.
+- Follow your lane's loop (`workflow.md`) and test-first (`conventions.md`
+  §Testing) in every lane.
+- A decision is made per `AGENTS.md` §3 (Decisions) and named in the plan,
+  with an ADR when it rejects a live alternative. A decision that comes up
+  mid-work is a step outside the plan (§3, Plan first).
 - Keep changes inside module boundaries; don't break contracts.
 - **Keep `AGENTS.md` stable.** It is read (and prompt-cached) at the start of
   every session — churn there breaks the cache and re-bills the whole file.

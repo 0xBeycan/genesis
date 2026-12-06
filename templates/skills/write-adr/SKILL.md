@@ -9,12 +9,9 @@ description: Record an architecture or tech decision as a numbered ADR. Use when
 
 The moment a decision rejects a live alternative, or locks something a future
 session would be tempted to undo — in either lane. The decision itself is made
-in the plan and gets the user's go: a technical choice the evidence settles
-names its source there; one it does not settle goes to the user as a
-recommendation. In the vibe lane the ADR file may be written after the code.
-A decision that first shows up during the build is a step outside the plan:
-it goes to the user before it is taken (when told to work autonomously, it is
-reported with its reason at the end). A routine, single-option decision needs
+in the plan (`AGENTS.md` §3, Decisions); one that first shows up during the
+build is a step outside the plan (§3, Plan first). In the vibe lane the ADR
+file may be written after the code. A routine, single-option decision needs
 no ADR: it is written where it applies.
 
 ## Steps

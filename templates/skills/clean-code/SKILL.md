@@ -23,19 +23,17 @@ existing style.
 - **Handle errors explicitly.** Type them where the stack allows; log with
   context; never silently swallow.
 - **Validate at boundaries.** Trust nothing crossing an edge (input, config, IO).
-- **Comments explain "why", not "what".** In English.
+- **Comments explain "why", not "what".** The full rule, code kept in a
+  comment included, is `AGENTS.md` §3.
 - **No dead code.** Remove what your change made unused. A finding of the gate
   (lint, typecheck, tests) is fixed wherever it is. Dead code outside your
   change that no check reports is removed with its evidence in its own commit,
-  never mixed into the change. Commented-out code with no reason is deleted —
-  git remembers; code left in a comment on purpose, with its reason beside it
-  (the old version and why it changed, or what turns it back on), is a comment
-  and stays.
+  never mixed into the change.
 - **Deny by default** for anything authorization-related.
 
 ## Notes
 
-This is the always-on baseline. Project-type skills (added for the chosen stack)
+This is the always-on baseline. Project-specific skills (`skills/README.md`)
 layer stack-specific conventions on top — they refine these rules, never relax
 them.
 

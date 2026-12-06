@@ -14,12 +14,13 @@ not a wish list.
 - [ ] **Tests** — a stack-appropriate runner is configured; new/changed behavior
       started from a failing test (both lanes); the tests the change affects
       pass (through the runner's affected-test mode where the stack has one);
-      the full suite runs when `alpha` goes into `main` (before the first
-      release: when a version is released) and in CI where the project has
-      one — not after every change.
+      the full suite, with the dependency audit (`docs/process/security.md`),
+      runs when `alpha` goes into `main` (before the first release: when a
+      version is released) and in CI where the project has one — not after
+      every change.
 - [ ] **Format** applied.
 - [ ] **Security** — no secrets/PII committed or logged; authorization is
       deny-by-default; new deps vetted (`docs/process/security.md`).
 - [ ] **Design** — respects the design system (if there is a UI).
-- [ ] **Docs/memory** — `docs/memory/progress.md` updated; ADR added if a
-      decision was made.
+- [ ] **Docs/memory** — `docs/memory/progress.md` updated; ADR added if an
+      alternative was rejected (`AGENTS.md` §3).

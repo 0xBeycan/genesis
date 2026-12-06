@@ -4,6 +4,46 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.17.0 — follow-up — 2026-12-06
+
+Fixes from the v0.17.0 review; the version stays v0.17.0.
+
+- **One home per rule** ([ADR-0016](docs/architecture/adr/0016-working-rules-follow-the-owner.md),
+  [ADR-0012](docs/architecture/adr/0012-one-home-per-fact.md)): the rules
+  v0.17.0 wrote into several files each get one home in `AGENTS.md` §3, and
+  the other files point there. New golden rules **Root cause** (`ponytail`,
+  `write-tests`, `review-own-diff`, `conventions.md` point to it) and
+  **Decisions** (made in the plan when the evidence settles them, otherwise
+  recommended for the user to pick; `write-adr`, `ideate`, the session
+  protocol and the workflow point to it). A step outside the plan stays in
+  Plan first (`write-adr`, `review-own-diff`, `ponytail`, the workflow and
+  the session protocol point to it); code kept in a comment stays in the
+  comment rule (`clean-code` points to it). The session protocol points at
+  `conventions.md` for test-first.
+- **The default lane at the first release is the user's call**, like CI and
+  PR review; nothing switches on its own (`workflow.md`, `automation.md`, the
+  roadmap, ADR-0002's amendment note). The spec lane drops its "post-alpha"
+  label.
+- **`review-own-diff`:** escalating to the spec lane is a step outside the
+  plan, handled per Plan first before any spec or ADR is written.
+- **`wrap-session`** runs as the last step of an agreed plan or when the user
+  asks; its trigger, `skills/README.md`, the docs map and the roadmap point at
+  the session protocol's End of session.
+- **Project-specific skills** are proposed only when a named, recurring
+  failure shows the need: `GENESIS.md` no longer asks for them at the
+  bootstrap; `skills/README.md` and `clean-code` drop "added for the chosen
+  stack".
+- **Dependency audit:** an audit row in `AGENTS.md` §6 and an audit step in
+  `ci.yml`; `security.md` points at the row, the Definition of Done runs the
+  audit with the full suite, and `GENESIS.md` scaffolds the row. The
+  full-suite row points at the Definition of Done.
+- The Definition of Done and `skills/README.md` ask for an ADR only when an
+  alternative was rejected.
+- `ponytail` sends chat to the user's own instructions instead of prose rules
+  the skeleton does not have; `conventions.md` drops the branch-naming
+  placeholder (branches only when the user asks, `AGENTS.md` §3); the root
+  `README.md` calls CI optional.
+
 ## v0.17.0 — 2026-12-06
 
 - **Templates follow the owner's working rules**

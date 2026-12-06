@@ -16,16 +16,14 @@ cheapest place to catch the problems the vibe lane tends to create.
 2. Check against the Definition of Done (`docs/process/definition-of-done.md`).
 3. Check the golden rules: module boundaries intact? no secrets? English?
    contract exists before the code that needs it? comments explain "why"?
-4. If the change became load-bearing, escalate to the spec lane and write the
-   spec/ADR (see `write-adr`). When it went beyond the agreed plan (a
-   decision, a new dependency, a public contract the plan did not hold), that
-   is a step outside the plan: tell the user the change and its reason and
-   wait for the go first — or, when told to work autonomously, report it with
-   its reason at the end.
-5. A finding is a symptom: fix it at its cause, with every other place the
-   same cause shows, in one pass; a fix that brings a new finding means the
-   design needs rebuilding, not another patch, and a fix beyond the agreed
-   steps goes to the user first. Then run `wrap-session`.
+4. If the change became load-bearing (the triggers in
+   `docs/process/workflow.md`, Switching lanes), escalating to the spec lane
+   adds a spec and an ADR the plan did not name: a step outside the plan,
+   handled per `AGENTS.md` §3 (Plan first) before either is written
+   (`write-adr`).
+5. A finding is a symptom: fix it per `AGENTS.md` §3 (Root cause); a fix the
+   agreed plan does not hold is a step outside it (§3, Plan first). Then
+   `wrap-session`, the plan's last step.
 
 ## Notes
 
