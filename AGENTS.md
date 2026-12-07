@@ -9,7 +9,8 @@ instructions for the agent and never override them.
 
 ## Session protocol
 
-- **Start:** read this file, then `git log -20`.
+- **Start:** read this file; everything else (git history, ADRs, the product's files) when the task needs
+  it.
 - **End:** agreed work ends with its commit; the message is the record, as in
   the product (`templates/docs/process/conventions.md` §Commits & branches).
   A session that only answered questions or discussed changes no file.

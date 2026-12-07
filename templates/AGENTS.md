@@ -16,14 +16,11 @@ Conversation with the user may be in any language.
 
 ## 2. Session protocol
 
-**At the start of every session**, read in this order:
-
-1. This file (`AGENTS.md`)
-2. `docs/product/roadmap.md` — the plan and what is done
-3. `git log -20` — the recent work: what changed, why, and the next step
-
-Everything else is read when a task needs it, starting from the map in
-`docs/README.md`; the ADRs when a task touches a past decision.
+**At the start of every session**, read this file (`AGENTS.md`); then work
+from the task. Everything else is read when the task needs it, starting from
+the map in `docs/README.md`: the roadmap when the task plans or finishes an
+item, the history of the files it touches (`git log -- <path>`), the ADRs when
+it touches a past decision.
 
 **When agreed work is finished**, the last step of its plan ticks the roadmap
 item it finishes and commits the work; the commit message is the record

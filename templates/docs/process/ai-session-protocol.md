@@ -7,15 +7,13 @@ point here; if the ritual changes, change it here.
 ## Start of session
 
 1. Read `AGENTS.md` (rules, stack, repo map).
-2. Read `docs/product/roadmap.md` — the plan and what is done.
-3. Read `git log -20` — the recent work: what changed, why, and the next step
-   it left.
-4. Restate the immediate goal; before changing anything, follow **Plan first**
+2. Restate the task; before changing anything, follow **Plan first**
    (`AGENTS.md` §3): the plan, then the user's go.
 
-Nothing else is read up front: the task's own branch of `docs/` (map:
-`docs/README.md`) when it needs it, and the ADRs when it touches a past
-decision.
+Nothing else is read up front. The task reads what it needs: the roadmap
+when it plans or finishes an item, the history of the files it touches
+(`git log -- <path>`), its own branch of `docs/` (map: `docs/README.md`), and
+the ADRs when it touches a past decision.
 
 ## During the session
 

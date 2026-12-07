@@ -3,8 +3,9 @@
 ## Status
 
 Accepted — amended by
-[2026-12-07-no-memory-bank](2026-12-07-no-memory-bank.md): the up-front reads
-are `AGENTS.md`, the roadmap and `git log -20`.
+[2026-12-07-no-memory-bank](2026-12-07-no-memory-bank.md) and
+[2026-12-07-a-session-starts-from-its-task](2026-12-07-a-session-starts-from-its-task.md): the only up-front read
+is `AGENTS.md`.
 
 ## Context
 

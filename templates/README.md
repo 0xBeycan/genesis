@@ -7,11 +7,10 @@
 ## Read order
 
 1. **[`AGENTS.md`](./AGENTS.md)** — the project's rules, stack and repo map
-2. [`docs/product/roadmap.md`](./docs/product/roadmap.md) — the plan and what's done
-3. `git log` — the recent work: what changed, why, what's next
 
 Everything else is read when a task needs it: [`docs/README.md`](./docs/README.md)
-maps it.
+maps it (the plan: [`docs/product/roadmap.md`](./docs/product/roadmap.md); the
+recent work: `git log`).
 
 The project's rules live in `AGENTS.md` — nothing is duplicated here, on purpose.
 

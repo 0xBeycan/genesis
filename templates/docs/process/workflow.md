@@ -29,7 +29,8 @@ pre-alpha and there is no one to review a PR anyway.
 READ → PLAN → SPEC → TEST → BUILD → VERIFY → COMMIT
 ```
 
-1. **READ** — what `AGENTS.md` §2 lists.
+1. **READ** — `AGENTS.md`, then what the task needs (`ai-session-protocol.md`,
+   Start of session).
 2. **PLAN** — the plan per `AGENTS.md` §3 (Plan first), naming the ADRs it
    needs (`ai-session-protocol.md`, During the session); wait for the user's go.
 3. **SPEC** — write/update `docs/features/<name>.md` first.

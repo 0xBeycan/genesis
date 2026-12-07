@@ -2,7 +2,9 @@
 
 ## Status
 
-Accepted
+Accepted — amended by
+[2026-12-07-a-session-starts-from-its-task](2026-12-07-a-session-starts-from-its-task.md): a session reads only
+`AGENTS.md` up front.
 
 ## Context
 
