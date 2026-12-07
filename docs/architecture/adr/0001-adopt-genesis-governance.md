@@ -2,7 +2,9 @@
 
 ## Status
 
-Accepted
+Accepted — amended by
+[2026-12-07-no-memory-bank](2026-12-07-no-memory-bank.md): no memory bank;
+the commit message is the record, and ADRs are dated, not numbered.
 
 ## Context
 

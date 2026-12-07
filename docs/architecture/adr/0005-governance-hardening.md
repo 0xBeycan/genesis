@@ -5,7 +5,9 @@
 Accepted — amended by [ADR-0007](0007-product-workshop-split.md): the version's
 single source is now `CHANGELOG.md` alone, and the bootstrap-guard design is
 superseded by the `templates/` split (live root CI; the product's CI ships
-active, inert by location).
+active, inert by location). Its memory rotation is superseded by
+[2026-12-07-no-memory-bank](2026-12-07-no-memory-bank.md): there is no
+progress log to rotate.
 
 ## Context
 

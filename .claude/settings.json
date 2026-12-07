@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo 'On every coding task, from the plan through the build, follow templates/skills/ponytail (the least code that solves the problem). A question gets an answer, not code. This repo is the Genesis workshop — the product lives in templates/; any change there ships with a CHANGELOG.md entry. Cloned to start a project? Read GENESIS.md first.'",
+            "command": "echo 'On every coding task, from the plan through the build, follow templates/skills/ponytail (the least code that solves the problem). A question gets an answer, not code. This repo is the Genesis workshop — the product lives in templates/. Cloned to start a project? Read GENESIS.md first.'",
             "statusMessage": "Loading Genesis workshop context"
           }
         ]

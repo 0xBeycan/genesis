@@ -6,8 +6,8 @@ repository into an agent-first, sustainable project foundation.**
 Genesis is two things:
 
 1. **A product** — the governance skeleton in [`templates/`](./templates/):
-   a canonical `AGENTS.md`, thin per-tool wrappers, a docs tree with a memory
-   bank, portable skills, and an optional quality-gate CI template.
+   a canonical `AGENTS.md`, thin per-tool wrappers, a docs tree, portable
+   skills, and an optional quality-gate CI template.
    Everything a project starts with, shipped as templates.
 2. **A protocol** — [`GENESIS.md`](./GENESIS.md): point a coding agent at it
    in your clone. It interviews you like a founding engineer — understands the
@@ -36,9 +36,8 @@ templates/     ← THE PRODUCT: the complete skeleton a new project receives
 GENESIS.md     ← the bootstrap protocol (interview → fill → move)
 CHANGELOG.md   ← the product's version history (single source of the version)
 AGENTS.md      ← rules for developing Genesis itself (this repo)
-docs/          ← Genesis's own memory bank + ADRs
-.github/       ← live CI: no placeholder syntax outside templates/;
-                 a templates/ change requires a CHANGELOG entry
+docs/          ← Genesis's own ADRs
+.github/       ← live CI: no placeholder syntax outside templates/
 ```
 
 ## How a project starts
@@ -57,8 +56,8 @@ Nothing in the finished project points back to Genesis: no name, link,
 version, or shared history. Clone it — don't fork it or generate from it as a
 GitHub template; both keep a permanent link to this repo.
 
-From then on, every session just reads `AGENTS.md` + the memory bank and
-continues where the last one left off.
+From then on, every session just reads `AGENTS.md`, the roadmap and the git
+log, and continues where the last one left off.
 
 ## Rules
 

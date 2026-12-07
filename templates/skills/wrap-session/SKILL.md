@@ -1,6 +1,6 @@
 ---
 name: wrap-session
-description: Close out agreed work that changed the repo. Use as the last step of its agreed plan, or when the user asks to wrap the session, in either lane (vibe or spec), to update the memory bank, rotate an overgrown progress log, check that the thin wrappers are still pure pointers, and run the Definition of Done so the next agent inherits an accurate, un-rotted state.
+description: Close out agreed work that changed the repo. Use as the last step of its agreed plan, or when the user asks to wrap the session, in either lane (vibe or spec), to tick the finished roadmap item, check that the thin wrappers are still pure pointers, run the Definition of Done, and commit with a message that records the work, so the next agent inherits an accurate, un-rotted state.
 ---
 
 # Wrap session
@@ -10,15 +10,14 @@ description: Close out agreed work that changed the repo. Use as the last step o
 As the last step of an agreed plan that changed the repo, or when the user
 asks to wrap the session — never otherwise
 (`docs/process/ai-session-protocol.md`, End of session). It matters most in
-the vibe lane, where it is the main guard against the memory bank drifting
-out of sync with the code.
+the vibe lane, where the commit message is the only record of the work.
 
 ## Steps
 
 Run the **End of session** checklist in
 `docs/process/ai-session-protocol.md` — that file is the canonical copy of the
-ritual (memory-bank update, progress rotation, wrapper check, DoD gate,
-commit per `AGENTS.md` §3). Don't work from memory; open it.
+ritual (roadmap tick, wrapper check, DoD gate, the commit that records the
+work). Don't work from memory; open it.
 
 ## Notes
 

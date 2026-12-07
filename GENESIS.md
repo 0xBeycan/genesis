@@ -72,9 +72,10 @@
   source where the answer lands (`stack.md`, an ADR). Never pin a tool or
   config the ecosystem has already deprecated — check when unsure.
 - **Never invent product facts.** "I don't know" is a valid answer: choose
-  sensibly, and log it in the **assumption ledger** (`docs/memory/context.md`
-  §Open questions) as *assumed — revisit*. Assumptions never masquerade as
-  the user's decisions.
+  sensibly, and write the choice where the fact belongs (`vision.md`,
+  `stack.md`, the roadmap), marked *assumed — revisit*, so one search for
+  that mark lists every assumption. Assumptions never masquerade as the
+  user's decisions.
 - **Git follows the skeleton's `AGENTS.md` §3.** The bootstrap ends with the
   project's first commit (MATERIALIZE step 8); nothing is pushed, the project
   has no remote yet.
@@ -178,8 +179,8 @@ Write no files yet — keep notes.
   choice for this project; they pick, or the default stands. Search first if
   your knowledge might be stale.
 - Record picks and versions for `stack.md`; a rejected live alternative means
-  an ADR (numbered from 0001 — the log carries only the project's own
-  decisions; adopting Genesis is not one of them).
+  an ADR (named per the `write-adr` skill; the log carries only the project's
+  own decisions — adopting Genesis is not one of them).
 
 ## 4. DESIGN — the experience (every project has one)
 
@@ -248,9 +249,9 @@ of Done's design box has a referent.
   differentiation. The Market table ships as an empty living form —
   competitor research happens during development (spec lane), to inform the
   founder's feature decisions, never at bootstrap.
-- **`context.md`** gets: stage, constraints, the assumption ledger, a hint
-  for the next agent. No Genesis version, name, or link — the project keeps
-  no trace of Genesis (MATERIALIZE step 7).
+- **Constraints** the founder named (deadline, budget, compliance) go into
+  `vision.md` §Scope; technical ones beside the choice they shape in
+  `stack.md`.
 - **Gotchas discovered along the way** (platform limits, API quirks, pricing
   cliffs found while searching) are written where they apply — `stack.md`
   beside the choice they constrain, or the part's own doc — note them now,
@@ -276,7 +277,8 @@ Summarize back, compactly:
 - stack table (what each pick costs; the source of each pick the evidence
   settled) + where it runs and ships · license + owner · design source
 - roadmap phases · lane, tools
-- **what you pushed back on and how it resolved** · the assumption ledger
+- **what you pushed back on and how it resolved** · the assumptions
+  (*assumed — revisit*)
 
 Then write the plan, once: the MATERIALIZE steps (§7) as they apply to this
 project, with what each step does, how it is checked, and the files it
@@ -334,13 +336,9 @@ In order — each step verifiable before the next:
    `! git grep -nE '(^|[^$])[{][{]|GENESIS[:]FILL|TODO[(]ci[)]' -- '*.md' '*.yml' '*.yaml' ':!*_template*' ':!GENESIS.md'`.
    It runs here, once; the project ships no placeholder check, since a
    placeholder it keeps later may be on purpose. Only when all are green,
-   tick Phase 0's boxes in `docs/product/roadmap.md`. Then write the Phase 0
-   entry at the top of `docs/memory/progress.md`, under the heading
-   `## <date> — Phase 0: foundation`: "Governance (rules, docs tree, memory
-   bank, skills) and a hello-world scaffold are in place; green: <the checks
-   that passed>" and "**Next step:** <the first feature phase, by its roadmap
-   name>". Fix a red check at its cause within the agreed plan. If the fix needs a step
-   outside the plan, stop: report the check red with its output and the
+   tick Phase 0's boxes in `docs/product/roadmap.md`. Fix a red check at its
+   cause within the agreed plan. If the fix needs a step outside the plan,
+   stop: report the check red with its output and the
    cause, keep `GENESIS.md` so the run can resume, and wait for the user's
    go. Never hand over red as done.
 7. **Delete `GENESIS.md`** — everything is verified green, its job is done.
@@ -350,11 +348,16 @@ In order — each step verifiable before the next:
    blockchain's genesis block, a UI skeleton loader) stays.
 8. **Make the first commit.** Stage everything again (step 7 changed
    files) and commit with a message in the chosen convention (e.g. `feat:
-   bootstrap <name>`). No push: the project has no remote yet.
+   bootstrap <name>`). Its body is the project's first record
+   (`docs/process/conventions.md` §Commits & branches): governance (rules,
+   docs tree, skills) and a hello-world scaffold are in place; green: <the
+   checks that passed>; next step: <the first feature phase, by its roadmap
+   name>. No push: the project has no remote yet.
 9. **Hand over.** What was created · the locked decisions and where each "why"
-   lives · the assumption ledger · the recommended next step · publishing:
+   lives · the assumptions (*assumed — revisit*) · the recommended next step ·
+   publishing:
    create an empty repo on their host, add it as `origin`, push.
 
 > The protocol ends here. From the next session on, the project speaks for
-> itself: read `AGENTS.md` + the memory bank and continue. That is the whole
-> point.
+> itself: read `AGENTS.md`, the roadmap and the git log, and continue. That
+> is the whole point.

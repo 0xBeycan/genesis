@@ -4,7 +4,8 @@ A change is **not done** until every applicable box is checked. This is a gate,
 not a wish list.
 
 - [ ] **Spec** — spec-lane work has an up-to-date `docs/features/<name>.md`;
-      vibe-lane work is recorded in `docs/memory/progress.md`.
+      vibe-lane work is recorded in its commit message
+      (`conventions.md` §Commits & branches).
 - [ ] **Code** — within module boundaries; every changed line traces to the
       request, the gate or the cause fixed; nothing the change made unused
       is left behind; comments explain "why"; English.
@@ -22,5 +23,5 @@ not a wish list.
 - [ ] **Security** — no secrets/PII committed or logged; authorization is
       deny-by-default; new deps vetted (`docs/process/security.md`).
 - [ ] **Design** — respects the design system (if there is a UI).
-- [ ] **Docs/memory** — `docs/memory/progress.md` updated; ADR added if an
+- [ ] **Docs** — the roadmap item the work finishes is ticked; ADR added if an
       alternative was rejected (`AGENTS.md` §3).

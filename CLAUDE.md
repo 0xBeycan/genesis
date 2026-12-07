@@ -5,5 +5,5 @@
 Genesis itself.**
 
 Thin wrapper for the Genesis **workshop** (this repo). All workshop rules live in
-**[`AGENTS.md`](./AGENTS.md)** — read it, then the memory bank
-(`docs/memory/`). The product being developed lives in `templates/`.
+**[`AGENTS.md`](./AGENTS.md)** — read it, then what its session protocol
+lists. The product being developed lives in `templates/`.

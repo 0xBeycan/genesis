@@ -10,15 +10,15 @@ discipline is not.
 ### 🏍️ Vibe lane (strict vibe) — default early / solo / exploratory
 
 ```
-READ → PLAN → TEST → BUILD → VERIFY → RECORD → COMMIT
+READ → PLAN → TEST → BUILD → VERIFY → COMMIT
 ```
 
 Fast and low-ceremony, but **not** sloppy. You skip the *upfront* paperwork
 (no spec, no ADR-before-code) — you do **not** skip the discipline: the plan
 still waits for the user's go (`AGENTS.md` §3), behavior-changing code still
 starts from a failing test, the Definition of Done gate still runs before
-anything is called done, and RECORD and COMMIT are steps of every plan that
-changes the repo.
+anything is called done, and COMMIT — whose message records the work — is a
+step of every plan that changes the repo.
 
 Use it when: prototyping, solo work, small/reversible changes, the project is
 pre-alpha and there is no one to review a PR anyway.
@@ -26,10 +26,10 @@ pre-alpha and there is no one to review a PR anyway.
 ### 🏛️ Spec lane (ceremony) — load-bearing / team
 
 ```
-READ → PLAN → SPEC → TEST → BUILD → VERIFY → RECORD → COMMIT
+READ → PLAN → SPEC → TEST → BUILD → VERIFY → COMMIT
 ```
 
-1. **READ** — `AGENTS.md` + memory bank.
+1. **READ** — what `AGENTS.md` §2 lists.
 2. **PLAN** — the plan per `AGENTS.md` §3 (Plan first), naming the ADRs it
    needs (`ai-session-protocol.md`, During the session); wait for the user's go.
 3. **SPEC** — write/update `docs/features/<name>.md` first.
@@ -37,8 +37,8 @@ READ → PLAN → SPEC → TEST → BUILD → VERIFY → RECORD → COMMIT
    code (test-first); see `conventions.md` §Testing.
 5. **BUILD** — implement within module boundaries until the test goes green.
 6. **VERIFY** — run the Definition of Done gate.
-7. **RECORD** — update the memory bank.
-8. **COMMIT** — per `AGENTS.md` §3 (Git); convention per `conventions.md` §Commits & branches.
+7. **COMMIT** — per `AGENTS.md` §3 (Git); the message records the work
+   (`conventions.md` §Commits & branches).
 
 > Before the first release, the vibe lane is the default. When the user calls
 > a version the first release (work moves to `alpha`, `AGENTS.md` §3), the
@@ -60,8 +60,8 @@ makes switching safe.
   security-sensitive change, or "others will now build on this." Escalating
   adds steps (spec, ADR) to the agreed plan, so it is a step outside it
   (`AGENTS.md` §3, Plan first), named with its trigger and the steps it adds;
-  the spec/ADR may then be written *retroactively* — the memory bank already
+  the spec/ADR may then be written *retroactively* — the git history already
   has the trail.
 - **Spec → Vibe (relax)** for throwaway spikes, on the same terms.
-- Switching never corrupts state because both lanes write to the **same memory
-  bank** and obey the **same invariants**.
+- Switching never corrupts state because both lanes record in the **same git
+  history** and obey the **same invariants**.

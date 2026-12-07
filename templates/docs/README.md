@@ -4,8 +4,8 @@ Who writes what:
 
 - **Humans** author `product/`, `architecture/` (incl. ADRs), `design/`,
   `process/`.
-- **Agents** update `memory/` (this repo's working-state docs, not the agent
-  tool's own memory) as the last step of an agreed plan
+- **Agents** tick the finished roadmap item and record their work in the
+  commit message as the last step of an agreed plan
   (`process/ai-session-protocol.md`, End of session). They add ADRs + feature
   specs as work demands.
 
@@ -24,5 +24,4 @@ Who writes what:
 | `process/automation.md`  | CI + hooks that enforce the gate.                |
 | `process/ai-session-protocol.md` | Start/end-of-session ritual.             |
 | `features/_template.md`  | Spec-before-code template.                       |
-| `memory/`                | Living state: progress · context.                |
 | `../skills/`             | Portable, tool-agnostic `SKILL.md` capabilities. |

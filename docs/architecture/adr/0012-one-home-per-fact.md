@@ -2,7 +2,9 @@
 
 ## Status
 
-Accepted
+Accepted — amended by
+[2026-12-07-no-memory-bank](2026-12-07-no-memory-bank.md): the up-front reads
+are `AGENTS.md`, the roadmap and `git log -20`.
 
 ## Context
 

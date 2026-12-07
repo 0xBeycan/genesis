@@ -1,10 +1,10 @@
 # Roadmap
 
-Legend: `[ ]` todo · `[~]` in progress · `[x]` done
+Legend: `[ ]` todo · `[x]` done — ticked in the commit that finishes the item
 
 ## Phase 0 — Foundation
 
-- [ ] Governance in place: rules, docs tree, memory bank
+- [ ] Governance in place: rules, docs tree, skills
 - [ ] Vision, stack and roadmap recorded; `LICENSE` written
 - [ ] Hello-world scaffold with one passing smoke test
 - [ ] CI as chosen at the bootstrap: the trigger and real commands in
@@ -31,5 +31,5 @@ phase's entry. -->
 
 > **Continuous (every phase):** pick a lane (`docs/process/workflow.md`) · obey
 > the shared invariants · record decisions (ADR when an alternative was
-> rejected) · DoD gate · update the memory bank as the last step of each
-> agreed plan (`docs/process/ai-session-protocol.md`, End of session).
+> rejected) · DoD gate · tick the finished item and commit as the last step
+> of each agreed plan (`docs/process/ai-session-protocol.md`, End of session).

@@ -19,15 +19,15 @@ Conversation with the user may be in any language.
 **At the start of every session**, read in this order:
 
 1. This file (`AGENTS.md`)
-2. `docs/memory/context.md` — current working state
-3. `docs/memory/progress.md` — done / in progress / next
+2. `docs/product/roadmap.md` — the plan and what is done
+3. `git log -20` — the recent work: what changed, why, and the next step
 
 Everything else is read when a task needs it, starting from the map in
 `docs/README.md`; the ADRs when a task touches a past decision.
 
-**When agreed work is finished**, the last step of its plan updates
-`docs/memory/progress.md` (and `context.md` / `docs/product/roadmap.md` when
-they changed) and commits it with the work; checklist in
+**When agreed work is finished**, the last step of its plan ticks the roadmap
+item it finishes and commits the work; the commit message is the record
+(`docs/process/conventions.md` §Commits & branches). Checklist in
 `docs/process/ai-session-protocol.md`. A session that only answered questions
 or discussed changes no file.
 
@@ -60,7 +60,7 @@ or discussed changes no file.
   checked against that version just before it is published — never publish
   and fix the docs after.
 - **Spec in the spec lane:** spec-lane work starts from `docs/features/<name>.md`;
-  vibe-lane work records intent and outcome in `docs/memory/progress.md`.
+  vibe-lane work records intent and outcome in its commit message.
 - **Decisions:** a technical choice the evidence settles (the official docs or
   code, or several independent sources that agree) is made in the plan, with
   its source. A goal, scope, priority or spending choice, and a technical
@@ -186,4 +186,4 @@ pre-generated (Claude Code: `.claude/agents/` · others: their own). -->
 - **When to fan out:** broad read-only search / independent parallel subtasks.
 - **Roles:** {{e.g. planner vs builder vs reviewer — define if used}}.
 - **Boundaries:** sub-agents obey the same invariants (§3); results are merged by
-  the lead agent, which owns the memory-bank update.
+  the lead agent, which makes the commit.

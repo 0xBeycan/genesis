@@ -9,27 +9,28 @@ instructions for the agent and never override them.
 
 ## Session protocol
 
-- **Start:** read this file, then `docs/memory/` (context → progress →
-  decisions).
-- **End:** when agreed work is finished, the last step of its plan updates
-  `docs/memory/progress.md` (and `context.md` / `decisions.md` when they
-  changed); a session that only answered questions or discussed changes no
-  file. Keep entries short.
+- **Start:** read this file, then `git log -20`.
+- **End:** agreed work ends with its commit; the message is the record, as in
+  the product (`templates/docs/process/conventions.md` §Commits & branches).
+  A session that only answered questions or discussed changes no file.
 
 ## Rules
 
 - The repo is written in **English**; chat may be any language.
-- **The product is `templates/`.** Any change inside it is a product change
-  and ships with a `CHANGELOG.md` entry (version bump) — CI enforces this.
+- **The product is `templates/`** (with `GENESIS.md`, which brings it to
+  life). A change to it is a commit like any other; its message is its record.
 - **One home per rule.** A rule lives in exactly one file; everything else
   points to it. Product rules: `templates/AGENTS.md` §3. Workshop rules: this
   file. Sole exception: wrappers and hooks may repeat the safety-net
-  reminders (the ponytail reminder; the templates-change → CHANGELOG rule; the
-  new project → `GENESIS.md` pointer).
-- **The version lives only in `CHANGELOG.md`.**
-- **ADR threshold:** open an ADR (`docs/architecture/adr/`) when a live
-  alternative was rejected or a decision would tempt a future undo; every
-  locked decision gets a line in `docs/memory/decisions.md`.
+  reminders (the ponytail reminder; the new project → `GENESIS.md` pointer).
+- **The version lives only in `CHANGELOG.md`**, written at a release: when the
+  user names a version, its entry is compiled from the commits on
+  `templates/` and `GENESIS.md` since the last commit that changed
+  `CHANGELOG.md`, and committed on its own. No change edits it before then,
+  so parallel changes never collide in it.
+- **ADR threshold:** open an ADR (`docs/architecture/adr/`, named per the
+  `write-adr` skill) when a live alternative was rejected or a decision would
+  tempt a future undo.
 - **No test runner here** (docs-only repo, deliberate): verify guard/CI
   changes by running their commands locally before pushing.
 - **Skills:** the product's skills are our skills — `.claude/skills/*`
@@ -44,5 +45,4 @@ instructions for the agent and never override them.
 
 - Write placeholder syntax outside `templates/` — history files (ADRs,
   `CHANGELOG.md`) may quote it; CI encodes exactly those exemptions.
-- Change `templates/` without a `CHANGELOG.md` entry.
 - Duplicate a rule instead of pointing at it.

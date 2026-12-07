@@ -33,7 +33,7 @@ decisions already constrained to one viable shape, reversible trivia.
    design direction is the user's pick, like a goal or the scope.
 5. **Record the rejects** once the choice is made (in the approved plan, or by
    the user's answer): an ADR when the fork was real (`write-adr`); a
-   debugging dead-end in the `progress.md` entry. Rejected alternatives are
+   debugging dead-end in the commit message. Rejected alternatives are
    the highest-signal part of the record.
 
 ## Notes

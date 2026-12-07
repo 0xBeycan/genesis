@@ -1,8 +1,8 @@
-# ADR-NNNN: {{short decision title}}
+# {{short decision title}}
 
 ## Status
 
-Proposed <!-- Proposed | Accepted | Superseded by ADR-XXXX -->
+Proposed <!-- Proposed | Accepted | Superseded by <its file name, linked> -->
 
 ## Context
 
@@ -19,4 +19,4 @@ Proposed <!-- Proposed | Accepted | Superseded by ADR-XXXX -->
 ---
 
 > When a decision changes later, open a **new** ADR and mark this one
-> `Superseded by ADR-XXXX`. Never edit an accepted ADR silently.
+> `Superseded by <its file name>`. Never edit an accepted ADR silently.

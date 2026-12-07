@@ -5,7 +5,10 @@
 Accepted — partially supersedes [ADR-0002](0002-two-lane-workflow.md),
 [ADR-0003](0003-test-first-discipline.md),
 [ADR-0004](0004-vendor-ponytail-caveman-skills.md), and
-[ADR-0005](0005-governance-hardening.md) (each carries a note).
+[ADR-0005](0005-governance-hardening.md) (each carries a note). Amended by
+[2026-12-07-no-memory-bank](2026-12-07-no-memory-bank.md): item 7's CI guard
+is gone (`CHANGELOG.md` is written at a release), and vibe-lane work is
+recorded in its commit message.
 
 ## Context
 

@@ -36,3 +36,7 @@ each row a source + date. -->
 **Out of scope (for now):**
 
 - {{...}}
+
+**Constraints** (deadline, budget, compliance — pruned if none):
+
+- {{...}}

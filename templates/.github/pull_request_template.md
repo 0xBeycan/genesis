@@ -2,9 +2,8 @@
 
 ## What & why
 
-<!-- One paragraph: what this change does and why. Link the spec (spec lane)
-     or name the progress entry (vibe lane); link the ADR if an alternative
-     was rejected. -->
+<!-- One paragraph: what this change does and why. Link the spec (spec lane);
+     link the ADR if an alternative was rejected. -->
 
 ## Definition of Done
 

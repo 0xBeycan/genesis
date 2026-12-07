@@ -35,7 +35,7 @@ file. The full suite stays out of hooks; it runs where
   grep, a symbol-level code-navigation MCP becomes worth wiring — research
   the current options at that moment, not from memory, and never on day one.
 - **Prompt-cache stability:** see `ai-session-protocol.md` — keep `AGENTS.md`
-  churn-free; session state belongs in the memory bank.
+  churn-free; session state belongs in commit messages.
 
 ## Maturity gates
 
@@ -48,4 +48,5 @@ file. The full suite stays out of hooks; it runs where
   switches on its own.
 
 > Automation enforces the invariants from `workflow.md`; it never replaces the
-> end-of-session memory update (`skills/wrap-session`).
+> end-of-session wrap-up and the commit that records the work
+> (`skills/wrap-session`).

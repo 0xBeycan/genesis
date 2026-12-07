@@ -75,4 +75,9 @@ is not.
 ## Commits & branches
 
 - Convention: {{COMMIT_CONVENTION}} _(default: Conventional Commits)_.
+- **The commit message is the project's record** — there is no separate
+  progress log, so parallel work never collides in one. Its body says why the
+  change was made, any dead end worth keeping, the roadmap item it finishes,
+  and the next step when the work leaves one. It names no person and no
+  agent: git records the author.
 - Commit, push, branch and PR flow: `AGENTS.md` §3 (Git).

@@ -23,9 +23,10 @@ skills/
 These apply to any project:
 
 - **`wrap-session`** — the end-of-session ritual, the last step of an agreed
-  plan that changed the repo (or run when the user asks): update the memory
-  bank, run the Definition of Done. The rot-guard for the vibe lane.
-- **`write-adr`** — scaffold a numbered ADR from the template.
+  plan that changed the repo (or run when the user asks): tick the roadmap,
+  run the Definition of Done, commit the record. The rot-guard for the vibe
+  lane.
+- **`write-adr`** — scaffold a dated ADR from the template.
 - **`review-own-diff`** — self-review a change against the Definition of Done
   before declaring it done.
 - **`clean-code`** — general code-quality rules (small single-responsibility
