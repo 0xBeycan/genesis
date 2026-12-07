@@ -4,7 +4,9 @@
 
 Accepted — amended by
 [2026-12-07-a-session-starts-from-its-task](2026-12-07-a-session-starts-from-its-task.md): a session reads only
-`AGENTS.md` up front.
+`AGENTS.md` up front; amended by
+[2026-12-07-agents-md-is-a-signpost](2026-12-07-agents-md-is-a-signpost.md): a finished roadmap item is
+removed, not ticked.
 
 ## Context
 

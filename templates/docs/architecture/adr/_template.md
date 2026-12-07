@@ -15,8 +15,3 @@ Proposed <!-- Proposed | Accepted | Superseded by <its file name, linked> -->
 ## Consequences
 
 {{What becomes easier and what becomes harder as a result. Trade-offs accepted.}}
-
----
-
-> When a decision changes later, open a **new** ADR and mark this one
-> `Superseded by <its file name>`. Never edit an accepted ADR silently.

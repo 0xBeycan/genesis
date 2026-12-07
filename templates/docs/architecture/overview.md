@@ -27,7 +27,3 @@
 ## Contract-first rules
 
 {{What must not be built before its contract/schema/spec exists.}}
-
-## Vendor isolation
-
-{{Which single module imports each vendor's SDK; what is deliberately fixed vs expected to swap later.}}

@@ -1,17 +1,15 @@
 # Security
 
-Baseline security expectations for every change; the principles below hold
-from day one. The detailed companion to the
-**Security** line in `definition-of-done.md` and the **deny-by-default** rule in
-`conventions.md`.
+Security rules for every change; they hold from day one.
 
 ## Secrets
 
-- **Never commit secrets.** No keys, tokens, passwords, or `.env` files in git
-  (`.gitignore` already blocks `.env*`, `*.pem`, `*.key`). Provide a
-  `.env.example` with empty/placeholder values when env vars exist.
+- `.gitignore` already blocks `.env*`, `*.pem`, `*.key` (committing a secret:
+  `AGENTS.md`, NEVER). Provide a `.env.example` with empty/placeholder values
+  when env vars exist.
 - **Secrets come from the environment / a secret manager,** never from source.
-- **Never log a secret or PII** — see `conventions.md` §Logging & observability.
+- **Never log a secret or PII** — no tokens, passwords, full payloads, emails;
+  redact at the boundary.
 - If a secret leaks, **tell the user at once**: the fix is to rotate it
   first, then scrub history. Both are the user's call — rotating acts on an
   outside service, and scrubbing pushed history needs a force-push, which
@@ -31,7 +29,7 @@ from day one. The detailed companion to the
 - **Commit the lockfile** so builds are reproducible.
 - **Pin / constrain versions;** review what a new dependency pulls in before
   adding it. Prefer fewer, well-maintained deps.
-- **Vulnerability audit** (the audit command in `AGENTS.md` §6) runs when a
+- **Vulnerability audit** (the audit command in `commands.md`) runs when a
   dependency is added or changed, and wherever the full suite runs
   (`definition-of-done.md`, Tests; the audit step in `.github/workflows/ci.yml`
   when the project has CI); it is not part of the per-change gate. Update
@@ -40,14 +38,10 @@ from day one. The detailed companion to the
 
 ## Reporting a vulnerability
 
-- The reporting channel lives in the root `SECURITY.md` (the file GitHub's
-  Security tab surfaces) — that is its single home; don't duplicate it here.
-  Do **not** open a public issue for an unpatched vulnerability.
+The reporting channel lives in the root `SECURITY.md`.
 
 ## Review
 
-- Security-sensitive changes (auth, crypto, input handling, new dependency,
-  anything touching secrets) are named as such in the plan, which then
-  carries the **spec-lane** steps and an extra pass (`skills/review-own-diff`);
-  work that turns security-sensitive mid-way is a step outside the plan
-  (`AGENTS.md` §3).
+Security-sensitive changes (auth, crypto, input handling, new dependency,
+anything touching secrets) are named as such in the plan, which then carries
+the spec-lane steps and an extra pass (`skills/review-own-diff`).

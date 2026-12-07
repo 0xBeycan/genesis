@@ -38,10 +38,6 @@ decisions already constrained to one viable shape, reversible trivia.
 
 ## Notes
 
-- Division of labor: `clean-code` = the *shape* of code · `ponytail` = the
-  *amount* of code · `ideate` = the *option space* before the commitment.
-  They chain, never clash: ideate lays out the what and recommends one —
-  goals and scope are the user's call; ponytail minimizes the how.
 - Diverge on the WHAT, stay boring on the HOW.
 - Time-boxed: this is a step, not a session. If the options don't
   meaningfully differ, say so and move on — forced variety is noise.

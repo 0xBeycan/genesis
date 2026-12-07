@@ -2,7 +2,9 @@
 
 ## Status
 
-Accepted
+Accepted — amended by
+[2026-12-07-agents-md-is-a-signpost](2026-12-07-agents-md-is-a-signpost.md): the owner's rules are
+pointed to, not copied into the skeleton.
 
 ## Context
 

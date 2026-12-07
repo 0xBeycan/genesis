@@ -58,7 +58,7 @@ context costs become a measured problem.
   2. Ponytail's "no abstraction with one implementation" yields to the
      provider-independence golden rule: external vendors stay behind adapters.
   3. Caveman **never compresses repository files** — code, docs, memory bank,
-     commits stay normal prose in the repo language (`AGENTS.md` §0).
+     commits stay normal prose in the repo language (`AGENTS.md` §3, NEVER).
   4. Caveman's wenyan (classical Chinese) intensity levels were trimmed.
 
 ## Consequences

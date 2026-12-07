@@ -76,7 +76,7 @@
   `stack.md`, the roadmap), marked *assumed — revisit*, so one search for
   that mark lists every assumption. Assumptions never masquerade as the
   user's decisions.
-- **Git follows the skeleton's `AGENTS.md` §3.** The bootstrap ends with the
+- **Git follows the user's own instructions.** The bootstrap ends with the
   project's first commit (MATERIALIZE step 8); nothing is pushed, the project
   has no remote yet.
 - **Resuming a broken run:** if `GENESIS.md` is present but the root already
@@ -169,7 +169,7 @@ Write no files yet — keep notes.
 - **Shape-typical extras** — ask only when implied: auth, billing, file
   storage, background work, realtime, third-party APIs. For every external
   vendor, name the **one module** that will import its SDK (vendor isolation,
-  `AGENTS.md` §3) and whether it is deliberately fixed or expected to swap.
+  `skills/clean-code`) and whether it is deliberately fixed or expected to swap.
 - **Technical founder:** their stack stands. Where a strong current
   alternative exists (ground rules), or a pick conflicts with DREAM/PRODUCT
   (scale, deprecated tooling), say so once, with sources; their answer
@@ -230,7 +230,7 @@ of Done's design box has a referent.
 ## 5. PLAN — roadmap, decisions, paper trail
 
 - **Roadmap** (`docs/product/roadmap.md`): Phase 0 = governance + hello-world
-  scaffold (bootstrap completes it — its boxes are ticked at Verify, once the
+  scaffold (bootstrap completes it — it is removed at Verify, once the
   checks pass) · feature phases named from the surface scoping, each with
   what "done" means · the first-release gate (when the user calls a version
   the first release, they decide the default lane, PR review and CI; nothing
@@ -319,13 +319,13 @@ In order — each step verifiable before the next:
    shape and stack · the gate's tools configured (the test runner with its
    affected-test mode where the stack has one, the linter/formatter, the
    typechecker on a typed stack) with **one passing smoke test** · the real
-   commands in `AGENTS.md` §6, one row each: install, run, lint, typecheck,
+   commands in `docs/process/commands.md`, one row each: install, run, lint, typecheck,
    the affected tests (every change), the full suite (before a release),
    the dependency audit (the ecosystem's current one), build — rows that
    don't apply are deleted · CI as chosen in SHAPE &
    STACK: the chosen trigger and the real commands in
    `.github/workflows/ci.yml` (delete steps that don't apply), or, with no
-   CI for now, `.github/workflows/` deleted · then write `AGENTS.md`'s repo map:
+   CI for now, `.github/workflows/` deleted · then write the repo map in `docs/README.md`:
    the top-level folders that now exist, one line each. No feature code — that's the roadmap's job (a
    pre-existing prototype ports in its named phase, not now).
 6. **Verify.** `git add -A` first — `git grep` sees **tracked** files only
@@ -336,7 +336,7 @@ In order — each step verifiable before the next:
    `! git grep -nE '(^|[^$])[{][{]|GENESIS[:]FILL|TODO[(]ci[)]' -- '*.md' '*.yml' '*.yaml' ':!*_template*' ':!GENESIS.md'`.
    It runs here, once; the project ships no placeholder check, since a
    placeholder it keeps later may be on purpose. Only when all are green,
-   tick Phase 0's boxes in `docs/product/roadmap.md`. Fix a red check at its
+   remove Phase 0 from `docs/product/roadmap.md`. Fix a red check at its
    cause within the agreed plan. If the fix needs a step outside the plan,
    stop: report the check red with its output and the
    cause, keep `GENESIS.md` so the run can resume, and wait for the user's

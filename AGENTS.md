@@ -13,7 +13,6 @@ instructions for the agent and never override them.
   it.
 - **End:** agreed work ends with its commit; the message is the record, as in
   the product (`templates/docs/process/conventions.md` §Commits & branches).
-  A session that only answered questions or discussed changes no file.
 
 ## Rules
 
@@ -21,8 +20,8 @@ instructions for the agent and never override them.
 - **The product is `templates/`** (with `GENESIS.md`, which brings it to
   life). A change to it is a commit like any other; its message is its record.
 - **One home per rule.** A rule lives in exactly one file; everything else
-  points to it. Product rules: `templates/AGENTS.md` §3. Workshop rules: this
-  file. Sole exception: wrappers and hooks may repeat the safety-net
+  points to it. Product rules: `templates/` (map: `templates/AGENTS.md`,
+  `templates/docs/README.md`). Workshop rules: this file. Sole exception: wrappers and hooks may repeat the safety-net
   reminders (the ponytail reminder; the new project → `GENESIS.md` pointer).
 - **The version lives only in `CHANGELOG.md`**, written at a release: when the
   user names a version, its entry is compiled from the commits on
@@ -39,8 +38,7 @@ instructions for the agent and never override them.
   docs-only repo (`ponytail`, `clean-code`, `write-adr`, `ideate`); `ponytail`
   applies to every coding task. The rest reference product-only process files
   and stay unwired here.
-- Git follows the product's rule (`templates/AGENTS.md` §3). Never commit
-  secrets.
+- Git follows the user's own instructions. Never commit secrets.
 
 ## NEVER
 

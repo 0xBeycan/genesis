@@ -1,7 +1,7 @@
 # CI — lint, typecheck, the full test suite, the dependency audit and the
 # build, on the trigger below. The per-change gate (lint, typecheck, affected
 # tests) runs locally; CI adds the full suite and the audit. Commands mirror
-# AGENTS.md §6 (docs/process/automation.md).
+# docs/process/commands.md (docs/process/automation.md).
 
 name: ci
 

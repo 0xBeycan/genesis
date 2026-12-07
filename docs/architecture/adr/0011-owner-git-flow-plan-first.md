@@ -2,7 +2,9 @@
 
 ## Status
 
-Accepted
+Accepted — amended by
+[2026-12-07-agents-md-is-a-signpost](2026-12-07-agents-md-is-a-signpost.md): the Git rule and Plan first
+live in the owner's own instructions; `AGENTS.md` keeps the plan's format.
 
 ## Context
 

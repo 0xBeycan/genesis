@@ -57,8 +57,9 @@ Nothing in the finished project points back to Genesis: no name, link,
 version, or shared history. Clone it — don't fork it or generate from it as a
 GitHub template; both keep a permanent link to this repo.
 
-From then on, every session just reads `AGENTS.md`, the roadmap and the git
-log, and continues where the last one left off.
+From then on, every session reads `AGENTS.md` and starts from its task;
+everything else (the roadmap, the git log, the docs) is read when the task
+needs it.
 
 ## Rules
 
