@@ -4,6 +4,36 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.18.0 — 2026-12-07
+
+- **No memory bank; the commit is the record**
+  ([ADR](docs/architecture/adr/2026-12-07-no-memory-bank.md)): the memory
+  bank was built for one writer, and parallel work (several people or agents,
+  outside pull requests) collided in it at every change. `docs/memory/` is
+  gone. The commit message is the record (`conventions.md` §Commits &
+  branches): why, dead ends worth keeping, the roadmap item it finishes, the
+  next step; no person or agent names.
+- **Session protocol:** a session reads `AGENTS.md`, the roadmap and
+  `git log -20`; the end-of-session ritual ticks the finished roadmap item,
+  checks the wrappers, runs the Definition of Done and commits. Rotation is
+  gone. The workflow drops its RECORD step; `wrap-session`, the Definition
+  of Done, `automation.md`, the docs map, the README, `ideate` and the PR
+  template follow.
+- **Roadmap:** `[ ]` / `[x]`, ticked in the commit that finishes the item;
+  `[~]` is gone.
+- **Assumptions and constraints:** an assumption is written beside its fact,
+  marked *assumed — revisit*; the founder's constraints go into `vision.md`
+  §Scope (new Constraints list), technical ones into `stack.md`.
+  `GENESIS.md` follows, and the Phase 0 record is the first commit's body.
+- **ADRs are dated:** `<YYYY-MM-DD>-<short-title>.md`, no shared counter
+  (`write-adr`, the ADR template).
+- **Workshop:** `decisions.md` is gone with the memory bank; `CHANGELOG.md`
+  is written at a release from the commits since the previous one, and CI no
+  longer requires an entry with every `templates/` change.
+- Projects already started: move `context.md`'s constraints and assumptions
+  beside their facts, delete `docs/memory/`, drop `[~]`, and take the files
+  above.
+
 ## v0.17.0 — follow-up — 2026-12-06
 
 Fixes from the v0.17.0 review; the version stays v0.17.0.
