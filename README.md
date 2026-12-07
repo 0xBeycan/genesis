@@ -1,7 +1,8 @@
 # Genesis
 
-**A reusable, project-agnostic bootstrap protocol that turns an empty
-repository into an agent-first, sustainable project foundation.**
+**A project-agnostic, agent-first project skeleton: an interview turns your
+idea into a running, tested repo. Work starts vibe-first and goes
+spec-driven when you choose, under rules every agent and teammate shares.**
 
 Genesis is two things:
 
@@ -24,8 +25,8 @@ developed.
 
 Building software with AI agents (and sharing it with human teammates) breaks
 down when context lives only in someone's head — or in a chat that scrolls
-away. Genesis establishes a durable, on-disk **single source of truth** once,
-so no session ever re-explains the project:
+away. Genesis writes the project's rules and knowledge to disk once — **each
+fact in one place** — so no session ever re-explains the project:
 
 > _"Today an AI works on this, tomorrow a human, next week another team."_
 
