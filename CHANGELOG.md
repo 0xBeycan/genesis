@@ -4,6 +4,15 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.19.1 — 2026-12-07
+
+- `GENESIS.md`'s closing note matches `AGENTS.md` §2: a session reads
+  `AGENTS.md` and starts from its task; the roadmap and the git log are read
+  when the task needs them.
+- `docs/README.md` describes `workflow.md` as the two lanes and switching
+  between them; the shared rules live in `AGENTS.md` since v0.19.0.
+- Projects on v0.19.0: take `docs/README.md`.
+
 ## v0.19.0 — 2026-12-07
 
 - **`AGENTS.md` is a signpost; every rule has one home**
