@@ -4,6 +4,28 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.19.0 — 2026-12-07
+
+- **`AGENTS.md` is a signpost; every rule has one home**
+  ([ADR](docs/architecture/adr/2026-12-07-agents-md-is-a-signpost.md)):
+  `AGENTS.md` is 47 lines that do not grow after the bootstrap — the pitch,
+  the session start, four golden rules (One home per fact, Plan, Decisions,
+  Root cause) and two NEVER items (English, secrets). Commands move to
+  `docs/process/commands.md`, the repo map to `docs/README.md`, MCP to
+  `stack.md`, entry files and slash commands to `skills/README.md`,
+  multi-agent work to `workflow.md`, the release rule to `conventions.md`.
+  Code-shape rules (boundaries, contract first, vendor isolation, errors,
+  comments, dead code) live in `clean-code`, testing rules in `write-tests`,
+  security rules in `security.md`; the owner's Git and plan rules stay in the
+  owner's own instructions.
+- `ai-session-protocol.md` is gone; its checklist is `wrap-session`.
+  `CLAUDE.md` is the import `@AGENTS.md`.
+- The roadmap lists open items only: a finished item is removed, not ticked;
+  the bootstrap removes Phase 0 at Verify.
+- `docs/guide/` is the optional home of user docs (a library, a plugin, a
+  CLI): agents read the same page; a finished spec's result goes there.
+- Projects on v0.18.x: move to this layout in a step of their own.
+
 ## v0.18.1 — 2026-12-07
 
 - **A session starts from its task**
