@@ -21,7 +21,7 @@ record of the work: when it is done, its user-visible result goes into
 | `architecture/stack.md`  | Locked tech stack + versions.                    |
 | `architecture/adr/`      | ADRs — one per rejected alternative.             |
 | `design/`                | Design source + handoff (UI projects only).      |
-| `process/workflow.md`    | The two lanes (vibe / spec) + shared invariants. |
+| `process/workflow.md`    | The two lanes (vibe / spec) and switching between them. |
 | `process/conventions.md` | Naming / API shape / logging / errors / commits. |
 | `process/commands.md`    | Install, run, lint, typecheck, test, audit, build. |
 | `process/security.md`    | Secrets, authz, input, dependencies, disclosure. |

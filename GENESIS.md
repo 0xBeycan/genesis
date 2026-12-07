@@ -359,5 +359,5 @@ In order — each step verifiable before the next:
    create an empty repo on their host, add it as `origin`, push.
 
 > The protocol ends here. From the next session on, the project speaks for
-> itself: read `AGENTS.md`, the roadmap and the git log, and continue. That
-> is the whole point.
+> itself: a session reads `AGENTS.md` and starts from its task; everything
+> else is read when the task needs it. That is the whole point.
