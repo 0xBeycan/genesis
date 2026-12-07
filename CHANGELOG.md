@@ -4,6 +4,17 @@ Versions of the **skeleton itself** — the workshop's record of what changed in
 `templates/` and `GENESIS.md`. A new project keeps none of it: MATERIALIZE
 sweeps this file with the rest of the workshop.
 
+## v0.18.1 — 2026-12-07
+
+- **A session starts from its task**
+  ([ADR](docs/architecture/adr/2026-12-07-a-session-starts-from-its-task.md)):
+  up front a session reads `AGENTS.md` only. The roadmap, the history of the
+  files the task touches (`git log -- <path>`), the ADRs and the docs are read
+  when the task needs them; v0.18.0's up-front roadmap and `git log -20` reads
+  are gone. `AGENTS.md` §2, `CLAUDE.md`, the README's read order, the session
+  protocol and the workflow's READ step follow; so does the workshop.
+- Projects already on v0.18.0: take the files above.
+
 ## v0.18.0 — 2026-12-07
 
 - **No memory bank; the commit is the record**
